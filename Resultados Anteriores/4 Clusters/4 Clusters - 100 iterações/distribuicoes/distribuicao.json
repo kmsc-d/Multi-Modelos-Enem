@@ -1,0 +1,4102 @@
+[
+  {
+    "iteracao": 0,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 81,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 25,
+          "CH": 16,
+          "LC": 13
+        }
+      },
+      "grupo_2": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 10,
+          "CH": 12,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 9,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 26,
+        "distribuicao_materias": {
+          "MT": 10,
+          "CN": 7,
+          "CH": 8,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 1,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 44,
+        "distribuicao_materias": {
+          "MT": 14,
+          "CN": 17,
+          "CH": 12,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 51,
+        "distribuicao_materias": {
+          "MT": 8,
+          "CN": 17,
+          "CH": 17,
+          "LC": 9
+        }
+      },
+      "grupo_3": {
+        "total_itens": 48,
+        "distribuicao_materias": {
+          "MT": 3,
+          "CN": 6,
+          "CH": 16,
+          "LC": 23
+        }
+      },
+      "grupo_4": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 5,
+          "CH": 0,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 2,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 10,
+          "CH": 2,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 62,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 18,
+          "CH": 18,
+          "LC": 21
+        }
+      },
+      "grupo_3": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 5,
+          "CH": 16,
+          "LC": 12
+        }
+      },
+      "grupo_4": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 14,
+          "CN": 12,
+          "CH": 9,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 3,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 16,
+          "CN": 19,
+          "CH": 10,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 43,
+        "distribuicao_materias": {
+          "MT": 7,
+          "CN": 10,
+          "CH": 17,
+          "LC": 9
+        }
+      },
+      "grupo_3": {
+        "total_itens": 51,
+        "distribuicao_materias": {
+          "MT": 2,
+          "CN": 9,
+          "CH": 18,
+          "LC": 22
+        }
+      },
+      "grupo_4": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 7,
+          "CH": 0,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 4,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 10,
+          "CH": 2,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 3,
+          "CN": 17,
+          "CH": 17,
+          "LC": 22
+        }
+      },
+      "grupo_3": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 6,
+          "CH": 17,
+          "LC": 12
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 16,
+          "CN": 12,
+          "CH": 9,
+          "LC": 2
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 5,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 40,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 12,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 40,
+        "distribuicao_materias": {
+          "MT": 7,
+          "CN": 7,
+          "CH": 17,
+          "LC": 9
+        }
+      },
+      "grupo_3": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 3,
+          "CN": 19,
+          "CH": 20,
+          "LC": 22
+        }
+      },
+      "grupo_4": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 7,
+          "CH": 0,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 6,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 8,
+          "CH": 3,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 61,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 19,
+          "CH": 17,
+          "LC": 21
+        }
+      },
+      "grupo_3": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 7,
+          "CN": 8,
+          "CH": 17,
+          "LC": 10
+        }
+      },
+      "grupo_4": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 14,
+          "CN": 10,
+          "CH": 8,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 7,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 11,
+          "CH": 9,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 40,
+        "distribuicao_materias": {
+          "MT": 7,
+          "CN": 7,
+          "CH": 16,
+          "LC": 10
+        }
+      },
+      "grupo_3": {
+        "total_itens": 49,
+        "distribuicao_materias": {
+          "MT": 2,
+          "CN": 9,
+          "CH": 15,
+          "LC": 23
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 21,
+          "CN": 18,
+          "CH": 5,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 8,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 53,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 22,
+          "CH": 6,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 43,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 5,
+          "CH": 15,
+          "LC": 22
+        }
+      },
+      "grupo_3": {
+        "total_itens": 37,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 5,
+          "CH": 16,
+          "LC": 10
+        }
+      },
+      "grupo_4": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 13,
+          "CH": 8,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 9,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 15,
+          "CH": 8,
+          "LC": 7
+        }
+      },
+      "grupo_2": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 2,
+          "CH": 16,
+          "LC": 9
+        }
+      },
+      "grupo_3": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 5,
+          "CH": 17,
+          "LC": 19
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 23,
+          "CH": 4,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 10,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 65,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 7,
+          "LC": 8
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 14,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 2,
+          "CH": 16,
+          "LC": 9
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 15,
+          "CH": 8,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 11,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 43,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 8,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 14,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 66,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 9,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 12,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 57,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 6,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 16,
+          "LC": 21
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 44,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 9,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 13,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 14,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 15,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 16,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 17,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 18,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 19,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 20,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 21,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 22,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 23,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 24,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 25,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 26,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 27,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 28,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 29,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 30,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 31,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 32,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 33,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 34,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 35,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 36,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 37,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 38,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 39,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 40,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 41,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 42,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 43,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 44,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 25,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 45,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 1,
+          "CH": 16,
+          "LC": 11
+        }
+      },
+      "grupo_3": {
+        "total_itens": 38,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 3,
+          "CH": 14,
+          "LC": 20
+        }
+      },
+      "grupo_4": {
+        "total_itens": 56,
+        "distribuicao_materias": {
+          "MT": 23,
+          "CN": 25,
+          "CH": 5,
+          "LC": 3
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 46,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 64,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 26,
+          "CH": 8,
+          "LC": 6
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 31,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 47,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 47,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 16,
+          "CH": 10,
+          "LC": 4
+        }
+      },
+      "grupo_2": {
+        "total_itens": 33,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 1,
+          "CH": 14,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 29,
+        "distribuicao_materias": {
+          "MT": 0,
+          "CN": 1,
+          "CH": 11,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 68,
+        "distribuicao_materias": {
+          "MT": 25,
+          "CN": 27,
+          "CH": 10,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 48,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 44,
+        "distribuicao_materias": {
+          "MT": 16,
+          "CN": 16,
+          "CH": 10,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 5,
+          "CH": 13,
+          "LC": 20
+        }
+      },
+      "grupo_3": {
+        "total_itens": 28,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 2,
+          "CH": 14,
+          "LC": 11
+        }
+      },
+      "grupo_4": {
+        "total_itens": 61,
+        "distribuicao_materias": {
+          "MT": 24,
+          "CN": 22,
+          "CH": 8,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 49,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 52,
+        "distribuicao_materias": {
+          "MT": 21,
+          "CN": 14,
+          "CH": 9,
+          "LC": 8
+        }
+      },
+      "grupo_2": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 3,
+          "CN": 12,
+          "CH": 16,
+          "LC": 10
+        }
+      },
+      "grupo_3": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 5,
+          "CN": 4,
+          "CH": 14,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 16,
+          "CN": 15,
+          "CH": 6,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 50,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 59,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 22,
+          "CH": 10,
+          "LC": 7
+        }
+      },
+      "grupo_2": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 5,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 1,
+          "CN": 4,
+          "CH": 15,
+          "LC": 12
+        }
+      },
+      "grupo_4": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 14,
+          "CH": 7,
+          "LC": 4
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 51,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 45,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 15,
+          "CH": 7,
+          "LC": 3
+        }
+      },
+      "grupo_2": {
+        "total_itens": 61,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 15,
+          "CH": 22,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 37,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 17
+        }
+      },
+      "grupo_4": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 12,
+          "CH": 3,
+          "LC": 2
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 52,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 32,
+        "distribuicao_materias": {
+          "MT": 15,
+          "CN": 12,
+          "CH": 3,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 5,
+          "CH": 12,
+          "LC": 13
+        }
+      },
+      "grupo_3": {
+        "total_itens": 61,
+        "distribuicao_materias": {
+          "MT": 6,
+          "CN": 15,
+          "CH": 22,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 48,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 7
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 53,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 52,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 19,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 35,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 12,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 6,
+          "LC": 2
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 54,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 41,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 5,
+          "LC": 2
+        }
+      },
+      "grupo_2": {
+        "total_itens": 34,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 4,
+          "CH": 12,
+          "LC": 14
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 12,
+          "CH": 8,
+          "LC": 6
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 55,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 51,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 11,
+          "CH": 19,
+          "LC": 17
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 42,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 18,
+          "CH": 5,
+          "LC": 2
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 56,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 57,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 58,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 59,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 60,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 61,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 62,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 63,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 64,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 65,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 66,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 67,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 68,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 69,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 70,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 71,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 72,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 73,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 74,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 75,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 76,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 77,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 78,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 79,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 80,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 81,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 82,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 83,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 84,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 85,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 86,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 87,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 88,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 89,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 90,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 91,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 92,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 93,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 94,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 95,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 96,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 97,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 98,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      },
+      "grupo_2": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_3": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_4": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 99,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 46,
+        "distribuicao_materias": {
+          "MT": 20,
+          "CN": 13,
+          "CH": 8,
+          "LC": 5
+        }
+      },
+      "grupo_2": {
+        "total_itens": 54,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 12,
+          "CH": 20,
+          "LC": 18
+        }
+      },
+      "grupo_3": {
+        "total_itens": 36,
+        "distribuicao_materias": {
+          "MT": 4,
+          "CN": 3,
+          "CH": 13,
+          "LC": 16
+        }
+      },
+      "grupo_4": {
+        "total_itens": 39,
+        "distribuicao_materias": {
+          "MT": 17,
+          "CN": 17,
+          "CH": 4,
+          "LC": 1
+        }
+      }
+    }
+  }
+]

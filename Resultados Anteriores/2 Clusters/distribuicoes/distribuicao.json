@@ -1,0 +1,117 @@
+[
+  {
+    "iteracao": 0,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 87,
+        "distribuicao_materias": {
+          "MT": 18,
+          "CN": 24,
+          "CH": 23,
+          "LC": 22
+        }
+      },
+      "grupo_2": {
+        "total_itens": 88,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 21,
+          "CH": 22,
+          "LC": 18
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 1,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 85,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 21,
+          "CH": 19,
+          "LC": 18
+        }
+      },
+      "grupo_2": {
+        "total_itens": 90,
+        "distribuicao_materias": {
+          "MT": 18,
+          "CN": 24,
+          "CH": 26,
+          "LC": 22
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 2,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 90,
+        "distribuicao_materias": {
+          "MT": 18,
+          "CN": 24,
+          "CH": 26,
+          "LC": 22
+        }
+      },
+      "grupo_2": {
+        "total_itens": 85,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 21,
+          "CH": 19,
+          "LC": 18
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 3,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 85,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 21,
+          "CH": 19,
+          "LC": 18
+        }
+      },
+      "grupo_2": {
+        "total_itens": 90,
+        "distribuicao_materias": {
+          "MT": 18,
+          "CN": 24,
+          "CH": 26,
+          "LC": 22
+        }
+      }
+    }
+  },
+  {
+    "iteracao": 4,
+    "resultados": {
+      "grupo_1": {
+        "total_itens": 90,
+        "distribuicao_materias": {
+          "MT": 18,
+          "CN": 24,
+          "CH": 26,
+          "LC": 22
+        }
+      },
+      "grupo_2": {
+        "total_itens": 85,
+        "distribuicao_materias": {
+          "MT": 27,
+          "CN": 21,
+          "CH": 19,
+          "LC": 18
+        }
+      }
+    }
+  }
+]

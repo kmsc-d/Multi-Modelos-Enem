@@ -1,0 +1,34 @@
+DISTRIBUIÇÃO DE MATÉRIAS POR GRUPO
+==================================================
+
+GRUPO_1:
+  Total de itens: 32
+  Distribuição por matéria:
+    MT: 15 itens ( 46.9%)
+    CN: 12 itens ( 37.5%)
+    CH:  3 itens (  9.4%)
+    LC:  2 itens (  6.2%)
+
+GRUPO_2:
+  Total de itens: 34
+  Distribuição por matéria:
+    MT:  4 itens ( 11.8%)
+    CN:  5 itens ( 14.7%)
+    CH: 12 itens ( 35.3%)
+    LC: 13 itens ( 38.2%)
+
+GRUPO_3:
+  Total de itens: 61
+  Distribuição por matéria:
+    MT:  6 itens (  9.8%)
+    CN: 15 itens ( 24.6%)
+    CH: 22 itens ( 36.1%)
+    LC: 18 itens ( 29.5%)
+
+GRUPO_4:
+  Total de itens: 48
+  Distribuição por matéria:
+    MT: 20 itens ( 41.7%)
+    CN: 13 itens ( 27.1%)
+    CH:  8 itens ( 16.7%)
+    LC:  7 itens ( 14.6%)

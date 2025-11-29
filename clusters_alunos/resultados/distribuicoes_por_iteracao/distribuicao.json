@@ -1,0 +1,6041 @@
+[
+  {
+    "iteracao": -1,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.7965231757659221,
+          "parametro_b": 2.1601342738669618,
+          "parametro_c": 0.16406110830871393
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 3.2337484607810674,
+          "parametro_b": 2.5766255240438953,
+          "parametro_c": 0.19376665544864394
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.4139944409376173,
+          "parametro_b": 0.22309943050216732,
+          "parametro_c": 0.0831907258040169
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 1.9153810632323816,
+          "parametro_b": -0.33550358195010427,
+          "parametro_c": 0.15581495632469014
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.3133501412891815,
+          "parametro_b": 1.2168515943097566,
+          "parametro_c": 0.20381766154543954
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.20110964017085,
+          "parametro_b": 2.256097951853159,
+          "parametro_c": 0.16515099887152399
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.5455553988473296,
+          "parametro_b": 1.1697038735484977,
+          "parametro_c": 0.17807722550288507
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.543733724324451,
+          "parametro_b": 2.4748906882876405,
+          "parametro_c": 0.12384403889868592
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.82671709991751,
+          "parametro_b": 1.3601102126604327,
+          "parametro_c": 0.21339376749633523
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0823369060932997,
+          "parametro_b": 0.8941259205237743,
+          "parametro_c": 0.169320785254178
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.4247445676096357,
+          "parametro_b": 2.0108127479438886,
+          "parametro_c": 0.20374069096374073
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.818260366469061,
+          "parametro_b": 2.154532868629923,
+          "parametro_c": 0.19237832302028926
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.7973743254320445,
+          "parametro_b": 0.6583118385434906,
+          "parametro_c": 0.14473785494841893
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.376917975181194,
+          "parametro_b": 0.5789077137788579,
+          "parametro_c": 0.1516096794522718
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 2.50803514725511,
+          "parametro_b": 1.754315317150857,
+          "parametro_c": 0.28769169570213715
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.2836788705496769,
+          "parametro_b": -1.6027563066810375,
+          "parametro_c": 0.0030819421415774102
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.6273995027221803,
+          "parametro_b": 0.9097005967884787,
+          "parametro_c": 0.07967518482150021
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.8740541255774622,
+          "parametro_b": 1.1545474125084922,
+          "parametro_c": 0.08940938032351822
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.4759950335121559,
+          "parametro_b": 3.4267483185244267,
+          "parametro_c": 0.15921124139261894
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.41351604883967,
+          "parametro_b": -0.47246668866411573,
+          "parametro_c": 0.0012363385845737113
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.574043520367358,
+          "parametro_b": 2.213443217889886,
+          "parametro_c": 0.16149309103453785
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.418438248173319,
+          "parametro_b": 1.6285250323050569,
+          "parametro_c": 0.15791917451571902
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.18052107051533,
+          "parametro_b": 1.390608306603748,
+          "parametro_c": 0.1380295276978102
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.7871031674584086,
+          "parametro_b": 0.48437070463419646,
+          "parametro_c": 0.23265211229960844
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.740098130114505,
+          "parametro_b": 0.9979758206078151,
+          "parametro_c": 0.17235143121533458
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.058660840044708,
+          "parametro_b": 2.87889491660534,
+          "parametro_c": 0.13658733608773277
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.3928658250508796,
+          "parametro_b": 1.124261253290794,
+          "parametro_c": 0.13410160599332774
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.5390382212577514,
+          "parametro_b": -0.5233038993739633,
+          "parametro_c": 0.0717290908474708
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.4712339362741271,
+          "parametro_b": 1.7864412104543879,
+          "parametro_c": 0.10653884529731733
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.223574945884008,
+          "parametro_b": 2.4253223062448037,
+          "parametro_c": 0.12463407149189777
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.1913505216801883,
+          "parametro_b": 1.3141683737613465,
+          "parametro_c": 0.14102404193155513
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.129180103093386,
+          "parametro_b": -0.040116691320884496,
+          "parametro_c": 0.07358956690590361
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8668604696353563,
+          "parametro_b": 2.377558210175926,
+          "parametro_c": 0.19681515077220885
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.7043729684917188,
+          "parametro_b": 0.9022914182770059,
+          "parametro_c": 0.2739225070350984
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.4739370569664763,
+          "parametro_b": 0.05748643604489433,
+          "parametro_c": 0.10253278156633361
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7881007889545029,
+          "parametro_b": 0.4159358915140412,
+          "parametro_c": 0.21915314567883193
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.284641810549588,
+          "parametro_b": 1.619204277928883,
+          "parametro_c": 0.25466488758017425
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.7538569849042254,
+          "parametro_b": 1.199351145523726,
+          "parametro_c": 0.2792771272220063
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.9108793665414243,
+          "parametro_b": 0.5078163151267017,
+          "parametro_c": 0.14693499187121786
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5303919702895096,
+          "parametro_b": 0.4958511249795893,
+          "parametro_c": 0.0021719157803366082
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 2.4904118753597535,
+          "parametro_b": 1.994339655444203,
+          "parametro_c": 0.1992667565185885
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.459929796019241,
+          "parametro_b": 1.1956948976908213,
+          "parametro_c": 0.10966417532693232
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.324020569676769,
+          "parametro_b": 2.010417930662409,
+          "parametro_c": 0.2563141969478727
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.7629142411817584,
+          "parametro_b": -0.13909883077545473,
+          "parametro_c": 0.0894050726667068
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 0.7352557168368551,
+          "parametro_b": 1.7700038250620278,
+          "parametro_c": 0.07183904993863592
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.2123044180222315,
+          "parametro_b": 2.4191273071920514,
+          "parametro_c": 0.14182649738751493
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.2569671174062846,
+          "parametro_b": 2.6004790791271084,
+          "parametro_c": 0.1710902426916962
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.305434954852866,
+          "parametro_b": 0.1705101462347125,
+          "parametro_c": 0.07540471919105324
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 1.7926304811307696,
+          "parametro_b": -0.4775920359148775,
+          "parametro_c": 0.09059725917954099
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.5902238751238147,
+          "parametro_b": 1.2306716011790098,
+          "parametro_c": 0.18248152076395815
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.6825584169756924,
+          "parametro_b": 2.3182617016940195,
+          "parametro_c": 0.17680955182220529
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.438813336715307,
+          "parametro_b": 1.2329630049466227,
+          "parametro_c": 0.18382688590173218
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 4.05942797612334,
+          "parametro_b": 2.413226085656103,
+          "parametro_c": 0.1322865563627799
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.8574639280229284,
+          "parametro_b": 1.376763593991565,
+          "parametro_c": 0.21596882768931194
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.1617844873225756,
+          "parametro_b": 0.8857360979195978,
+          "parametro_c": 0.17421120753431404
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.3261298159113615,
+          "parametro_b": 1.9219450313890825,
+          "parametro_c": 0.201089043542333
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 4.146948682444572,
+          "parametro_b": 2.142226647406459,
+          "parametro_c": 0.20631592904636456
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.7394182435393561,
+          "parametro_b": 0.6331659637280936,
+          "parametro_c": 0.13623126821340456
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.2063241557729563,
+          "parametro_b": 0.6014602703115829,
+          "parametro_c": 0.15158854001353245
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 2.5504659432237706,
+          "parametro_b": 1.808073956618512,
+          "parametro_c": 0.2787512754076231
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.17830539670035,
+          "parametro_b": -1.6503796827005999,
+          "parametro_c": 0.004618021548320206
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.5911501118004705,
+          "parametro_b": 0.5116679152304784,
+          "parametro_c": 0.003295467655925488
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.8982611646719749,
+          "parametro_b": 1.4211393951601232,
+          "parametro_c": 0.14932932166471233
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.7197711425890483,
+          "parametro_b": 2.7564169498806312,
+          "parametro_c": 0.16400357033816162
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.377009230571154,
+          "parametro_b": -0.4402609157184293,
+          "parametro_c": 0.0018262188393841916
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.112438916180594,
+          "parametro_b": 2.250422695283382,
+          "parametro_c": 0.15098513441872485
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.3330247430430795,
+          "parametro_b": 1.6679286249387206,
+          "parametro_c": 0.16445185078140934
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.1735308611007644,
+          "parametro_b": 1.4697016410433439,
+          "parametro_c": 0.16274813870522725
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.548875899503322,
+          "parametro_b": 0.4411809596573839,
+          "parametro_c": 0.20440626912007612
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.392909927894887,
+          "parametro_b": 0.9780209087711447,
+          "parametro_c": 0.14226904363433554
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.5478926936396515,
+          "parametro_b": 2.7461693023238816,
+          "parametro_c": 0.12392484534068633
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.493084938913425,
+          "parametro_b": 1.143913068135462,
+          "parametro_c": 0.14233334876999745
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.5871296460357252,
+          "parametro_b": -0.4599794368561591,
+          "parametro_c": 0.09278966430759124
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.6484426887289922,
+          "parametro_b": 1.7174554859926188,
+          "parametro_c": 0.10919186398524261
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.9510251351896453,
+          "parametro_b": 2.4877334352142784,
+          "parametro_c": 0.13189453402863438
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.3312395564734953,
+          "parametro_b": 1.2835180481779038,
+          "parametro_c": 0.1243506538493795
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.025212453331727,
+          "parametro_b": -0.00357805426271004,
+          "parametro_c": 0.06879190418555216
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.718069544670907,
+          "parametro_b": 2.4672595066269785,
+          "parametro_c": 0.20270664485667866
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.6627103863918653,
+          "parametro_b": 0.966076565809173,
+          "parametro_c": 0.2824223032612494
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.6401457851679053,
+          "parametro_b": 0.14342513803847623,
+          "parametro_c": 0.13418892816596392
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7045177861339038,
+          "parametro_b": 0.4270165179073401,
+          "parametro_c": 0.19742442392586304
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.007114363661486,
+          "parametro_b": 1.5688117148532899,
+          "parametro_c": 0.2555903238946787
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.9058056522832876,
+          "parametro_b": 1.270147528163574,
+          "parametro_c": 0.28808709496224366
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.4085005238396002,
+          "parametro_b": 0.4531162364808144,
+          "parametro_c": 0.11423763176463003
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5740959983248618,
+          "parametro_b": 0.4312900446184502,
+          "parametro_c": 0.005121030027592966
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.1557527077435323,
+          "parametro_b": 1.9798338828031927,
+          "parametro_c": 0.19596292651542704
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.778805519742634,
+          "parametro_b": 1.2297451421504533,
+          "parametro_c": 0.10574987651764567
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.0595920645540433,
+          "parametro_b": 2.014778452021233,
+          "parametro_c": 0.24721584406805588
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.0665087527112522,
+          "parametro_b": -0.10948762369327655,
+          "parametro_c": 0.12369173676530636
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.280811020781433,
+          "parametro_b": 1.6214142802826446,
+          "parametro_c": 0.16041126187415017
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 0,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.578785542956998,
+          "parametro_b": 2.251133130909757,
+          "parametro_c": 0.16488659745879064
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 3.1586314270242144,
+          "parametro_b": 2.6315321656027146,
+          "parametro_c": 0.19887570292016024
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.5023218458806864,
+          "parametro_b": 0.2484880686466447,
+          "parametro_c": 0.09164605403154638
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.289484139341281,
+          "parametro_b": -0.10065449389108676,
+          "parametro_c": 0.25503454820165805
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.330967914314645,
+          "parametro_b": 1.2636080902029159,
+          "parametro_c": 0.22128152939450146
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.2333481844490013,
+          "parametro_b": 2.244975661883542,
+          "parametro_c": 0.15767499822596281
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.3438634035110044,
+          "parametro_b": 1.1656147546325153,
+          "parametro_c": 0.17147475385963604
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.4840818831388116,
+          "parametro_b": 2.5671408201046293,
+          "parametro_c": 0.11947954465376953
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.107411077046739,
+          "parametro_b": 1.3613352786208641,
+          "parametro_c": 0.2182096819078986
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.247383966326089,
+          "parametro_b": 0.8945408564878831,
+          "parametro_c": 0.16575525923875603
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.191247222631625,
+          "parametro_b": 2.0764131330471054,
+          "parametro_c": 0.20701164831409638
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.386507477570577,
+          "parametro_b": 2.1587830279404177,
+          "parametro_c": 0.1874361964676538
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.9076953462838937,
+          "parametro_b": 0.7078839142532198,
+          "parametro_c": 0.1611514696882885
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.3242962628052153,
+          "parametro_b": 0.5508865164406963,
+          "parametro_c": 0.14678423480662156
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.8443300748018954,
+          "parametro_b": 1.7890645024927827,
+          "parametro_c": 0.25216946495719367
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.2520591284070601,
+          "parametro_b": -1.576545883950922,
+          "parametro_c": 0.0033807042615732674
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8081282698393238,
+          "parametro_b": 1.3063809076424675,
+          "parametro_c": 0.16953874282269965
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.8306261928780059,
+          "parametro_b": 0.9623267326414429,
+          "parametro_c": 0.03637443843544999
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.0388124345807728,
+          "parametro_b": 3.1082365127825073,
+          "parametro_c": 0.16345989078176879
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4241123176445967,
+          "parametro_b": -0.5025263037480677,
+          "parametro_c": 0.0015146952280365123
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.313420498758015,
+          "parametro_b": 2.1860818121738768,
+          "parametro_c": 0.16246662407750237
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.668800955893629,
+          "parametro_b": 1.6343677552686837,
+          "parametro_c": 0.1553967238309117
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.04987351757401,
+          "parametro_b": 1.367678878478516,
+          "parametro_c": 0.118271215593681
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.801586286849058,
+          "parametro_b": 0.521477143703035,
+          "parametro_c": 0.26092577123408356
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.6919269379706785,
+          "parametro_b": 1.0139442793326754,
+          "parametro_c": 0.18370485902297135
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 2.842209602220641,
+          "parametro_b": 2.902614241874252,
+          "parametro_c": 0.13725163032486376
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.338243206697369,
+          "parametro_b": 1.1069456024010282,
+          "parametro_c": 0.12994929697163238
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.375492256708827,
+          "parametro_b": -0.7225196977251738,
+          "parametro_c": 0.0069544365294722955
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.4239243935162285,
+          "parametro_b": 1.7742182895656518,
+          "parametro_c": 0.10308869916533657
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.170777286297102,
+          "parametro_b": 2.4272811045531486,
+          "parametro_c": 0.12200380225136728
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.2582977430840776,
+          "parametro_b": 1.3100414502138453,
+          "parametro_c": 0.15423935610215736
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.028950408202003,
+          "parametro_b": -0.06009075751765836,
+          "parametro_c": 0.07383178744402114
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8969028566330342,
+          "parametro_b": 2.3079990521592717,
+          "parametro_c": 0.1929516459786993
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.6668761226886886,
+          "parametro_b": 0.8826904099482853,
+          "parametro_c": 0.2629110810568387
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.3923178591408116,
+          "parametro_b": -0.006777437223319883,
+          "parametro_c": 0.09227898910820757
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7647391287743759,
+          "parametro_b": 0.47705293452585074,
+          "parametro_c": 0.24428362395350908
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.3622729082003833,
+          "parametro_b": 1.6491762282421898,
+          "parametro_c": 0.26220269741522145
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.7550293024609371,
+          "parametro_b": 1.169724227774696,
+          "parametro_c": 0.2783116618481084
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.9129845783792216,
+          "parametro_b": 0.5414397374745894,
+          "parametro_c": 0.16235337902527208
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5337992944629055,
+          "parametro_b": 0.5358166351513087,
+          "parametro_c": 0.0038338608455733645
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 2.0750314139969848,
+          "parametro_b": 2.085014426517552,
+          "parametro_c": 0.2004318072301053
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.3899745230021523,
+          "parametro_b": 1.192742131221134,
+          "parametro_c": 0.10914489054649831
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.6701481216822622,
+          "parametro_b": 1.989247879691271,
+          "parametro_c": 0.26280822927124986
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.894826857400226,
+          "parametro_b": -0.12131626349003075,
+          "parametro_c": 0.10420944288036929
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 0.8091128538424016,
+          "parametro_b": 1.5621137550693014,
+          "parametro_c": 0.03266256412524108
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.5017164780303123,
+          "parametro_b": 2.28403120203745,
+          "parametro_c": 0.1497336598330863
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.2390822159546495,
+          "parametro_b": 2.569971977922762,
+          "parametro_c": 0.16541477008051453
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.2217393013397553,
+          "parametro_b": 0.13758744521994584,
+          "parametro_c": 0.061320471993629146
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 1.714031789687211,
+          "parametro_b": -0.6439529005983422,
+          "parametro_c": 0.0009110270664162572
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.510402705276169,
+          "parametro_b": 1.1804424267787472,
+          "parametro_c": 0.16004078867189347
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.440063938824803,
+          "parametro_b": 2.3337700061183817,
+          "parametro_c": 0.1816886117101801
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.6153266043786907,
+          "parametro_b": 1.2435592468137893,
+          "parametro_c": 0.18908703461426707
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 4.10599905096348,
+          "parametro_b": 2.3600131396723336,
+          "parametro_c": 0.13694327899363348
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.6525133889317987,
+          "parametro_b": 1.3824840499662114,
+          "parametro_c": 0.21165779171402332
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0160303829733173,
+          "parametro_b": 0.8923305751092043,
+          "parametro_c": 0.17761531432326574
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.556791952822393,
+          "parametro_b": 1.8818351446571897,
+          "parametro_c": 0.1983534167744621
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.103845226692667,
+          "parametro_b": 2.1592627755358214,
+          "parametro_c": 0.21082016288408129
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.638049820691673,
+          "parametro_b": 0.5802525835788146,
+          "parametro_c": 0.11492677405710894
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.2950480987174338,
+          "parametro_b": 0.6445032394251496,
+          "parametro_c": 0.15942675474048268
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 3.253127377434555,
+          "parametro_b": 1.7904556234866564,
+          "parametro_c": 0.3038209003964122
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.1987878703244634,
+          "parametro_b": -1.6814279664917542,
+          "parametro_c": 0.005361314701322897
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.5961877925804336,
+          "parametro_b": 0.3806808195116562,
+          "parametro_c": 0.0012969342404272688
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.046319454694351,
+          "parametro_b": 1.6129725268682895,
+          "parametro_c": 0.20471149618776457
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.001677666756435,
+          "parametro_b": 2.98365023549716,
+          "parametro_c": 0.16165398443214551
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3714240250603917,
+          "parametro_b": -0.4048197119033135,
+          "parametro_c": 0.0012655475101132868
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.25787578092484,
+          "parametro_b": 2.3068702024261825,
+          "parametro_c": 0.1502339369202017
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.961280593908594,
+          "parametro_b": 1.6722864068554248,
+          "parametro_c": 0.16688586183732648
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.321857912593127,
+          "parametro_b": 1.49679891812552,
+          "parametro_c": 0.17989494112461815
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.603960009453307,
+          "parametro_b": 0.4266365691149183,
+          "parametro_c": 0.1811818854819709
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.480160286860558,
+          "parametro_b": 0.9780564560499805,
+          "parametro_c": 0.13457060208187135
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 4.224020086776701,
+          "parametro_b": 2.701807434391407,
+          "parametro_c": 0.12337525331215686
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.512697228672426,
+          "parametro_b": 1.1691769644660241,
+          "parametro_c": 0.14484138078878628
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.8382997044595912,
+          "parametro_b": -0.27178418184431,
+          "parametro_c": 0.1513150328705491
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.720370152536822,
+          "parametro_b": 1.74067450659464,
+          "parametro_c": 0.11358458135068206
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.909041859256466,
+          "parametro_b": 2.5114244344927883,
+          "parametro_c": 0.13432602417527068
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.269108076164447,
+          "parametro_b": 1.2978676702659957,
+          "parametro_c": 0.11229204511432526
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.0792626724063763,
+          "parametro_b": 0.007921208082913508,
+          "parametro_c": 0.06064142256689696
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.6547393964914376,
+          "parametro_b": 2.570562664277322,
+          "parametro_c": 0.20576816684374244
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.7225372688797225,
+          "parametro_b": 0.9985419654858204,
+          "parametro_c": 0.2949050878710276
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.7092910278445377,
+          "parametro_b": 0.18286389112781193,
+          "parametro_c": 0.13255405895579145
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7665700238110285,
+          "parametro_b": 0.39563372531053703,
+          "parametro_c": 0.18047044948904792
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.005207251498524,
+          "parametro_b": 1.5413647509705453,
+          "parametro_c": 0.24821807198792462
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.918058976906757,
+          "parametro_b": 1.3124284528980454,
+          "parametro_c": 0.28984825190747227
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.4202102362533155,
+          "parametro_b": 0.4278383470510207,
+          "parametro_c": 0.09743751494087351
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5704740351759657,
+          "parametro_b": 0.39276810002784646,
+          "parametro_c": 0.0020433077488909526
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.4640044115577644,
+          "parametro_b": 1.9418357916447,
+          "parametro_c": 0.1906436499018657
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.8042354040381934,
+          "parametro_b": 1.2437227751632187,
+          "parametro_c": 0.10515820518286628
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.8126307019738603,
+          "parametro_b": 2.0452318110736765,
+          "parametro_c": 0.24062120634017412
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.8724123365815675,
+          "parametro_b": -0.13934341139846937,
+          "parametro_c": 0.09884264704911318
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.1886369863688424,
+          "parametro_b": 1.7849772106254629,
+          "parametro_c": 0.19411877945753908
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 1,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.5855402683680722,
+          "parametro_b": 2.1902349276314665,
+          "parametro_c": 0.16225501277762025
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 3.1811602346757253,
+          "parametro_b": 2.583610906406147,
+          "parametro_c": 0.2145944099295668
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.6338269435535155,
+          "parametro_b": 0.29176713768033624,
+          "parametro_c": 0.11370201774849722
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 3.142457388207372,
+          "parametro_b": 0.1573383926118081,
+          "parametro_c": 0.30371635888189474
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 4.094816048169267,
+          "parametro_b": 1.249609183022843,
+          "parametro_c": 0.24674180130109882
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.893863344071618,
+          "parametro_b": 2.1815328223214028,
+          "parametro_c": 0.15222745710877778
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.3784750803035246,
+          "parametro_b": 1.0999573380386978,
+          "parametro_c": 0.1633366659232064
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.3770934459050177,
+          "parametro_b": 2.462419303610797,
+          "parametro_c": 0.11341497193974674
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.0940024034335023,
+          "parametro_b": 1.362403606939711,
+          "parametro_c": 0.22218981901293902
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.3032806059136197,
+          "parametro_b": 0.903940474513844,
+          "parametro_c": 0.17840383004675722
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.1824206615001804,
+          "parametro_b": 2.0619809176156574,
+          "parametro_c": 0.2055980398911146
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.0434853459700983,
+          "parametro_b": 2.115923189578582,
+          "parametro_c": 0.18099136950592762
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.130077332547703,
+          "parametro_b": 0.7716208283128912,
+          "parametro_c": 0.1861875798430634
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.3781612499946823,
+          "parametro_b": 0.47872756448774695,
+          "parametro_c": 0.13873706584944379
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.3922503573536036,
+          "parametro_b": 1.6015523176176663,
+          "parametro_c": 0.1957384974648292
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.3867335232264617,
+          "parametro_b": -1.4444832046330736,
+          "parametro_c": 0.0027315344944208635
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 1.0551856819038299,
+          "parametro_b": 1.6237695992016925,
+          "parametro_c": 0.22885072244007706
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.9677085136193904,
+          "parametro_b": 0.768098538346063,
+          "parametro_c": 0.0007029163745975742
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.4822826112595155,
+          "parametro_b": 3.5013974284320812,
+          "parametro_c": 0.16709034179644858
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4553444097813737,
+          "parametro_b": -0.5527438007487093,
+          "parametro_c": 0.001222941324110676
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.467735070155712,
+          "parametro_b": 2.1348254420480006,
+          "parametro_c": 0.16900090622775854
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.649537425699619,
+          "parametro_b": 1.5654864837191067,
+          "parametro_c": 0.1513552642675746
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.1210807999650485,
+          "parametro_b": 1.2720979371807555,
+          "parametro_c": 0.09561510864029074
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.828147787798964,
+          "parametro_b": 0.5551500517882739,
+          "parametro_c": 0.2957706437461061
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.8614467644552644,
+          "parametro_b": 1.0076236168433013,
+          "parametro_c": 0.20988840085297555
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 2.3309760567962337,
+          "parametro_b": 3.000623840258113,
+          "parametro_c": 0.14863312373607718
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.3484240075281697,
+          "parametro_b": 1.0928262424544735,
+          "parametro_c": 0.1385864049895406
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.3920309151010661,
+          "parametro_b": -0.9208887592805868,
+          "parametro_c": 0.0011373869204101298
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.3402379524924497,
+          "parametro_b": 1.7299334059887437,
+          "parametro_c": 0.09434483130727916
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.223782060815444,
+          "parametro_b": 2.3936198759188168,
+          "parametro_c": 0.12291113106698705
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.29018536853105,
+          "parametro_b": 1.3311344698873946,
+          "parametro_c": 0.1737189178688694
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.0287142007125367,
+          "parametro_b": -0.1376099514998247,
+          "parametro_c": 0.05627323553798595
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 2.0085356371483,
+          "parametro_b": 2.2364882921369516,
+          "parametro_c": 0.1901645197935509
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.7945242461039381,
+          "parametro_b": 0.800020399837104,
+          "parametro_c": 0.25499437986675105
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.2177350179116893,
+          "parametro_b": -0.28543114884632576,
+          "parametro_c": 0.0025693715094286503
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.8685201749004559,
+          "parametro_b": 0.525369855217589,
+          "parametro_c": 0.28361042509586576
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.57551320018293,
+          "parametro_b": 1.6547028241819315,
+          "parametro_c": 0.26889845901107684
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.5933505635783758,
+          "parametro_b": 1.001322171849518,
+          "parametro_c": 0.23690543199202843
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.3287773630164237,
+          "parametro_b": 0.5861145409542721,
+          "parametro_c": 0.18853761434233704
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.517705375915698,
+          "parametro_b": 0.6215951418248208,
+          "parametro_c": 0.0031109954636514645
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 2.257484860730493,
+          "parametro_b": 1.9944557091224844,
+          "parametro_c": 0.2045697410476136
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.351848282237269,
+          "parametro_b": 1.152844473547556,
+          "parametro_c": 0.11885429988440582
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.624264134345944,
+          "parametro_b": 1.9597845767769313,
+          "parametro_c": 0.2721240948500092
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.028370532500275,
+          "parametro_b": -0.02078910842720726,
+          "parametro_c": 0.1342805829063033
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 0.9556962228116765,
+          "parametro_b": 1.4224934718004913,
+          "parametro_c": 0.0002968965357678832
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.4756121087633254,
+          "parametro_b": 2.3171500937555143,
+          "parametro_c": 0.15055332985409417
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.222669995334622,
+          "parametro_b": 2.569493612601194,
+          "parametro_c": 0.15080063713388367
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.136058665158195,
+          "parametro_b": 0.030088577522309586,
+          "parametro_c": 0.013932960492860082
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 1.8851987828789607,
+          "parametro_b": -0.7471943803810567,
+          "parametro_c": 0.0004492823984962421
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.4546505548092936,
+          "parametro_b": 1.1794890360719075,
+          "parametro_c": 0.14136903071072052
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.887558835852276,
+          "parametro_b": 2.369575865786001,
+          "parametro_c": 0.18846012043797655
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.673191701584447,
+          "parametro_b": 1.2833976534394447,
+          "parametro_c": 0.1947319210637084
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 4.322847959413885,
+          "parametro_b": 2.40234292778351,
+          "parametro_c": 0.14069201232489992
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.6537451933057103,
+          "parametro_b": 1.354910906965751,
+          "parametro_c": 0.2057138894068882
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0992391315831527,
+          "parametro_b": 0.8765108422964605,
+          "parametro_c": 0.1665695193582112
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.841503379704897,
+          "parametro_b": 1.8450526216736238,
+          "parametro_c": 0.20009571968203033
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.7838276552783388,
+          "parametro_b": 2.1381961349495215,
+          "parametro_c": 0.21669105199696095
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.5682907965971886,
+          "parametro_b": 0.5018183998481814,
+          "parametro_c": 0.08613710939259973
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.3591047604180946,
+          "parametro_b": 0.7150066432211897,
+          "parametro_c": 0.1685380098027418
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 4.511959708658733,
+          "parametro_b": 1.8457983994593787,
+          "parametro_c": 0.3205052238329595
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.1021048454031066,
+          "parametro_b": -1.8305635382289613,
+          "parametro_c": 0.004181390586973314
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.6700885742567014,
+          "parametro_b": 0.1930744770821518,
+          "parametro_c": 0.0010863570145959803
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.187322893915018,
+          "parametro_b": 1.8745465209500207,
+          "parametro_c": 0.2645760823841644
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.6072041379997213,
+          "parametro_b": 2.739670056566179,
+          "parametro_c": 0.15719684788149468
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3625681853267513,
+          "parametro_b": -0.3527519554264148,
+          "parametro_c": 0.0018814247422028676
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.878213128152826,
+          "parametro_b": 2.3059040684501912,
+          "parametro_c": 0.14408115179155598
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.996515283808611,
+          "parametro_b": 1.7067541634885701,
+          "parametro_c": 0.17023949008860315
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.391135626641049,
+          "parametro_b": 1.5608933425723364,
+          "parametro_c": 0.1994318497360851
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.704436660663266,
+          "parametro_b": 0.41351061930069644,
+          "parametro_c": 0.15285396696359993
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.512452695975696,
+          "parametro_b": 0.9767918089904014,
+          "parametro_c": 0.11430393404465942
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 4.010133119122426,
+          "parametro_b": 2.6925237813578775,
+          "parametro_c": 0.1114962714085707
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.645925344736801,
+          "parametro_b": 1.1615604564513027,
+          "parametro_c": 0.13831985970654043
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.1734311619847446,
+          "parametro_b": -0.022191080740703983,
+          "parametro_c": 0.19136792113344459
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.7904855268428665,
+          "parametro_b": 1.745817526681108,
+          "parametro_c": 0.11480064157706424
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.867371884057244,
+          "parametro_b": 2.5012902209370163,
+          "parametro_c": 0.13304281175668872
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.3647153922232382,
+          "parametro_b": 1.2615091568431416,
+          "parametro_c": 0.09748209359120746
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.0783149481285244,
+          "parametro_b": 0.06520404937020262,
+          "parametro_c": 0.06487650587884168
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.5420826939373509,
+          "parametro_b": 2.6326779024794233,
+          "parametro_c": 0.20687143472169323
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.6506069944067376,
+          "parametro_b": 1.0726905141834306,
+          "parametro_c": 0.30150868035540906
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 2.0170610347514635,
+          "parametro_b": 0.33024879585770067,
+          "parametro_c": 0.1686058924375141
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7275717030791908,
+          "parametro_b": 0.35428409302057695,
+          "parametro_c": 0.14226772612441532
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.0196888912059117,
+          "parametro_b": 1.5049153989665163,
+          "parametro_c": 0.24174145248759116
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.258087321387379,
+          "parametro_b": 1.405788548501768,
+          "parametro_c": 0.3163090708397244
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.343900023760341,
+          "parametro_b": 0.39236086623214994,
+          "parametro_c": 0.07484526093186837
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5972972710028015,
+          "parametro_b": 0.32938975817069166,
+          "parametro_c": 0.004999188237604715
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.5340399743893967,
+          "parametro_b": 1.9467302243264986,
+          "parametro_c": 0.18910199756971305
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.037980624386765,
+          "parametro_b": 1.2541563041042372,
+          "parametro_c": 0.09724628451827233
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.8448500402889336,
+          "parametro_b": 2.038480760485329,
+          "parametro_c": 0.2322790656201713
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.8333097701901315,
+          "parametro_b": -0.20228245007372841,
+          "parametro_c": 0.0834155768956676
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.7771276399594245,
+          "parametro_b": 1.8053418394626388,
+          "parametro_c": 0.2751505565812158
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 2,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.406008400451809,
+          "parametro_b": 2.2910482220392727,
+          "parametro_c": 0.15340042937579237
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 3.4076661568548086,
+          "parametro_b": 2.566710893112054,
+          "parametro_c": 0.2187658953061945
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.8195803342499606,
+          "parametro_b": 0.3876531780743081,
+          "parametro_c": 0.150796206282164
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 3.3516827803072053,
+          "parametro_b": 0.2637025177309135,
+          "parametro_c": 0.2943427996236755
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.4942421196864606,
+          "parametro_b": 1.3016874316916176,
+          "parametro_c": 0.25706381470215783
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.379837045801371,
+          "parametro_b": 2.2304815680281185,
+          "parametro_c": 0.1528073508673305
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.1539808204108124,
+          "parametro_b": 1.1114334243018495,
+          "parametro_c": 0.15993936574005
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.6378527200857795,
+          "parametro_b": 2.5028940383122573,
+          "parametro_c": 0.11504993519093398
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.293444813215543,
+          "parametro_b": 1.4276309601378838,
+          "parametro_c": 0.24153393751595115
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.308565409871221,
+          "parametro_b": 0.9258373176843581,
+          "parametro_c": 0.19011968159240725
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.023245591515262,
+          "parametro_b": 2.119810227949206,
+          "parametro_c": 0.2056674797163257
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.781254617140111,
+          "parametro_b": 2.192405367273025,
+          "parametro_c": 0.18483842490644878
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.3957296879169143,
+          "parametro_b": 0.8628390488191726,
+          "parametro_c": 0.2028220397088099
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.2443517137568887,
+          "parametro_b": 0.45349237732726355,
+          "parametro_c": 0.13581876841497076
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.2923340753800487,
+          "parametro_b": 1.6384341370818662,
+          "parametro_c": 0.1652060510152954
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.3752151699008832,
+          "parametro_b": -1.3770592585587296,
+          "parametro_c": 0.0011049739973017084
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 1.1171554520163935,
+          "parametro_b": 1.845944752300243,
+          "parametro_c": 0.23717169953350137
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.1302093904066186,
+          "parametro_b": 0.7375142537703113,
+          "parametro_c": 0.00026831963877792394
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.9924878770763759,
+          "parametro_b": 3.2261761123475727,
+          "parametro_c": 0.17980067103174235
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4448328832663553,
+          "parametro_b": -0.5457984514859654,
+          "parametro_c": 0.0009277126540235208
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 6.514801043254562,
+          "parametro_b": 2.144179859291444,
+          "parametro_c": 0.1709853974151921
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.120368333984815,
+          "parametro_b": 1.6088477909694785,
+          "parametro_c": 0.15453923166519665
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.063237899928763,
+          "parametro_b": 1.2964279661219515,
+          "parametro_c": 0.093583652476589
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.6767011504837854,
+          "parametro_b": 0.5701008714356522,
+          "parametro_c": 0.30541923252924325
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.360047818982765,
+          "parametro_b": 1.0094387677328012,
+          "parametro_c": 0.20566751373821723
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.303527305003309,
+          "parametro_b": 2.855559655467949,
+          "parametro_c": 0.14901474924096833
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.27922613434141,
+          "parametro_b": 1.1269038774822508,
+          "parametro_c": 0.14756145774511994
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.4875707618214427,
+          "parametro_b": -1.0331022429077437,
+          "parametro_c": 0.0005674157133557389
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.3418530166026201,
+          "parametro_b": 1.6935403595163518,
+          "parametro_c": 0.09240104486043402
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.4235300829379383,
+          "parametro_b": 2.419338720212926,
+          "parametro_c": 0.12881490368943416
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.100287264353339,
+          "parametro_b": 1.3569116268382095,
+          "parametro_c": 0.1682194072134762
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.029041548151483,
+          "parametro_b": -0.14713286981616258,
+          "parametro_c": 0.03604346646025442
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.929012724492223,
+          "parametro_b": 2.269922854741619,
+          "parametro_c": 0.18512469184873565
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.9073394966413453,
+          "parametro_b": 0.8302399725407412,
+          "parametro_c": 0.25746933274283806
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.3217675342068564,
+          "parametro_b": -0.31440277202642664,
+          "parametro_c": 0.0005678347208298087
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.939754296201088,
+          "parametro_b": 0.6121686299498985,
+          "parametro_c": 0.2970783475920277
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.3107182056042954,
+          "parametro_b": 1.7115739162747043,
+          "parametro_c": 0.2763329148643106
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.653931737215576,
+          "parametro_b": 0.9896361869864645,
+          "parametro_c": 0.21948528576349088
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.1934638230659362,
+          "parametro_b": 0.6485309483775951,
+          "parametro_c": 0.2022194353864674
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5161882694364538,
+          "parametro_b": 0.7968812329002604,
+          "parametro_c": 0.002198998483655409
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.8264235781236182,
+          "parametro_b": 2.1585955237827847,
+          "parametro_c": 0.20381229341217103
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.2214399788939665,
+          "parametro_b": 1.1893451345081218,
+          "parametro_c": 0.12488922365131538
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 4.0889269345949835,
+          "parametro_b": 1.973364498625375,
+          "parametro_c": 0.2704399803491221
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.425767602987204,
+          "parametro_b": 0.12820575564541709,
+          "parametro_c": 0.17086904420809457
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.1803458292815314,
+          "parametro_b": 1.3818904383621522,
+          "parametro_c": 0.00010608297833069619
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.7216969902607193,
+          "parametro_b": 2.244518727842788,
+          "parametro_c": 0.16117270233490585
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.1880216802485277,
+          "parametro_b": 2.6265106418680184,
+          "parametro_c": 0.14865262810492139
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1028882139891418,
+          "parametro_b": 0.005606563762082676,
+          "parametro_c": 0.00141640148376302
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.031674487274659,
+          "parametro_b": -0.8113674480179868,
+          "parametro_c": 0.00042298519580113455
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.6617840655022893,
+          "parametro_b": 1.1727302227123018,
+          "parametro_c": 0.1352720290295402
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.258820725515778,
+          "parametro_b": 2.3584115140669693,
+          "parametro_c": 0.18614213601184573
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.8452511176460376,
+          "parametro_b": 1.307026157676498,
+          "parametro_c": 0.19578813080282828
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.5896067548243713,
+          "parametro_b": 2.4219213186828257,
+          "parametro_c": 0.1401083719236854
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.6583932552461977,
+          "parametro_b": 1.3291490782259365,
+          "parametro_c": 0.1913450558535968
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.016089347670067,
+          "parametro_b": 0.8850751430085729,
+          "parametro_c": 0.1556647211601633
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 4.047430872277772,
+          "parametro_b": 1.8525025534154027,
+          "parametro_c": 0.20113912399862396
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.719148860709896,
+          "parametro_b": 2.1241220014269033,
+          "parametro_c": 0.20985966038817266
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.5024866943983564,
+          "parametro_b": 0.41955220932100523,
+          "parametro_c": 0.06309050766216286
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.497876237382923,
+          "parametro_b": 0.7604852143079742,
+          "parametro_c": 0.17144644146627308
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.630050720514986,
+          "parametro_b": 1.8390293279074152,
+          "parametro_c": 0.3383733805554815
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.1235505759276303,
+          "parametro_b": -1.887458259279006,
+          "parametro_c": 0.004941740097275641
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.7164978644247391,
+          "parametro_b": 0.0666839763285969,
+          "parametro_c": 0.0010255434238127675
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.2546714071550062,
+          "parametro_b": 2.182193923095188,
+          "parametro_c": 0.30308083067752006
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.087287443357099,
+          "parametro_b": 2.909716530263996,
+          "parametro_c": 0.14729229682346895
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3542092474408822,
+          "parametro_b": -0.35673418859397615,
+          "parametro_c": 0.0009545111857091063
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 3.597610229219654,
+          "parametro_b": 2.38820133046787,
+          "parametro_c": 0.14289989866595995
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.692953662596946,
+          "parametro_b": 1.7046073062815295,
+          "parametro_c": 0.16796673896108752
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.4372071121628114,
+          "parametro_b": 1.5726321689419753,
+          "parametro_c": 0.19933276592642857
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.768564247866502,
+          "parametro_b": 0.4162166089558278,
+          "parametro_c": 0.1429146113617531
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.770409207755919,
+          "parametro_b": 1.0040759173444374,
+          "parametro_c": 0.11668422791859703
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.4530691086532803,
+          "parametro_b": 2.7636949132411552,
+          "parametro_c": 0.11328409125015576
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.6096604406062065,
+          "parametro_b": 1.1621100083204785,
+          "parametro_c": 0.12877892931933327
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.2325385967446345,
+          "parametro_b": 0.05510803109672136,
+          "parametro_c": 0.1769088676116776
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.873421383000295,
+          "parametro_b": 1.8095192128403772,
+          "parametro_c": 0.12061685145337483
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.8384411664255036,
+          "parametro_b": 2.5091825734684847,
+          "parametro_c": 0.12815428747759586
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.515593014272166,
+          "parametro_b": 1.2760184875404545,
+          "parametro_c": 0.1044027386865643
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.044163916339389,
+          "parametro_b": 0.08326001599680834,
+          "parametro_c": 0.08009017238461415
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.6691551397837583,
+          "parametro_b": 2.5938826290736703,
+          "parametro_c": 0.21248637082250602
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.5932575029522074,
+          "parametro_b": 1.104061642091874,
+          "parametro_c": 0.30683383924180657
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 2.018359213472508,
+          "parametro_b": 0.4323341179142992,
+          "parametro_c": 0.1916054453265614
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.690795920311125,
+          "parametro_b": 0.30724525555942483,
+          "parametro_c": 0.13178230685627457
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.2445016414538834,
+          "parametro_b": 1.5020798686888701,
+          "parametro_c": 0.2377859530886005
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.2588389217156584,
+          "parametro_b": 1.4805333524629338,
+          "parametro_c": 0.3355727581589985
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.478309359976811,
+          "parametro_b": 0.36867286253566933,
+          "parametro_c": 0.06462796893816304
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5991017333916087,
+          "parametro_b": 0.1910636696398333,
+          "parametro_c": 0.002228472936847097
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.809547882219219,
+          "parametro_b": 1.912168543884375,
+          "parametro_c": 0.1849702025518948
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.0625546057036988,
+          "parametro_b": 1.2550892683732096,
+          "parametro_c": 0.09033085197448418
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.5804257508580832,
+          "parametro_b": 2.0755854074668276,
+          "parametro_c": 0.2338449806135306
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.58162645632089,
+          "parametro_b": -0.40834945340919143,
+          "parametro_c": 0.001732140413229985
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.3672793621701111,
+          "parametro_b": 2.0488404539451883,
+          "parametro_c": 0.29262721548516724
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 3,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.3451833685456298,
+          "parametro_b": 2.3013389391806554,
+          "parametro_c": 0.14055223941208453
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.453551491997482,
+          "parametro_b": 2.658022893600008,
+          "parametro_c": 0.2152464870439925
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.7765210551977857,
+          "parametro_b": 0.3724210257862192,
+          "parametro_c": 0.15372048451263637
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 3.1808152102698775,
+          "parametro_b": 0.2951322284251865,
+          "parametro_c": 0.2932675296372092
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.6065975392877507,
+          "parametro_b": 1.2825967147135746,
+          "parametro_c": 0.257780890746292
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.145170429262483,
+          "parametro_b": 2.2017977444819525,
+          "parametro_c": 0.15956873442919284
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.2877731336533,
+          "parametro_b": 1.0776585406341463,
+          "parametro_c": 0.16180893199440158
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.5169597431742825,
+          "parametro_b": 2.4911171200475377,
+          "parametro_c": 0.12047919519635396
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.9852379741914654,
+          "parametro_b": 1.422304138707443,
+          "parametro_c": 0.24189883031394324
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.146008289591428,
+          "parametro_b": 0.9188481754197753,
+          "parametro_c": 0.20032356656353073
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 2.7089652430030497,
+          "parametro_b": 2.080259906418244,
+          "parametro_c": 0.20183388359219104
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.40607921054481,
+          "parametro_b": 2.1475236593802487,
+          "parametro_c": 0.18716336016674776
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.627967698577683,
+          "parametro_b": 0.921903660108913,
+          "parametro_c": 0.21844936256295522
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.4330101573884897,
+          "parametro_b": 0.4359203648790377,
+          "parametro_c": 0.14190873828595668
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.4114759823755794,
+          "parametro_b": 1.5357589576762398,
+          "parametro_c": 0.16829816296730218
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.4592600178941952,
+          "parametro_b": -1.292655322550199,
+          "parametro_c": 0.0014161862062448526
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 1.2575603177703527,
+          "parametro_b": 1.9783815321936773,
+          "parametro_c": 0.2579971274768654
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.285816525736561,
+          "parametro_b": 0.6759059977618649,
+          "parametro_c": 0.0004892440161284885
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.667867930075975,
+          "parametro_b": 3.3904653024908344,
+          "parametro_c": 0.18800386660951124
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4970462740208828,
+          "parametro_b": -0.5653922394895075,
+          "parametro_c": 0.0011110478021885137
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.881608119419055,
+          "parametro_b": 2.119816687678077,
+          "parametro_c": 0.1741275611746908
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.397632651965659,
+          "parametro_b": 1.5603575395504115,
+          "parametro_c": 0.16524104228804434
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.1776553015404803,
+          "parametro_b": 1.243999487570986,
+          "parametro_c": 0.09690033239905242
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.539774465979757,
+          "parametro_b": 0.5359761615248879,
+          "parametro_c": 0.2987051827796328
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.184281953191885,
+          "parametro_b": 0.9261473581147197,
+          "parametro_c": 0.18847884087806735
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.580383059619379,
+          "parametro_b": 2.8419114521205464,
+          "parametro_c": 0.153997268283231
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.344813478682482,
+          "parametro_b": 1.1277590972182208,
+          "parametro_c": 0.15636661526254542
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.6763755526634172,
+          "parametro_b": -1.0646350425301236,
+          "parametro_c": 0.0006246932890352719
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.4496425670015312,
+          "parametro_b": 1.6357030665445855,
+          "parametro_c": 0.09922905861180283
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.569029639330407,
+          "parametro_b": 2.350629846772646,
+          "parametro_c": 0.1344797918362092
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.1076258086338537,
+          "parametro_b": 1.3479335110069428,
+          "parametro_c": 0.16336292954986217
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.166585235900762,
+          "parametro_b": -0.1707855500976634,
+          "parametro_c": 0.01595298432701062
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.9486167604430296,
+          "parametro_b": 2.3161357162971443,
+          "parametro_c": 0.19299320698477837
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.1774407024653937,
+          "parametro_b": 0.8309012890272086,
+          "parametro_c": 0.2767419636364206
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.4732960377400233,
+          "parametro_b": -0.33225740236216383,
+          "parametro_c": 0.0004007119679340785
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.9698313461526313,
+          "parametro_b": 0.6058287575030413,
+          "parametro_c": 0.2883511475961281
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.285738611732802,
+          "parametro_b": 1.6512047859889232,
+          "parametro_c": 0.28092030937251533
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.9872856204797853,
+          "parametro_b": 0.9861821733668193,
+          "parametro_c": 0.22531861436106843
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.4173465073385483,
+          "parametro_b": 0.6747456503950614,
+          "parametro_c": 0.20874936411680256
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5026877653492421,
+          "parametro_b": 0.9730665648813944,
+          "parametro_c": 0.0043364670670271175
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.8984412795298427,
+          "parametro_b": 2.078991257605727,
+          "parametro_c": 0.19759602038324728
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.09958431110838,
+          "parametro_b": 1.1739657970081767,
+          "parametro_c": 0.1250669854026075
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.513226582504526,
+          "parametro_b": 1.9829609523341487,
+          "parametro_c": 0.27304508790794585
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.8678549768141894,
+          "parametro_b": 0.284154214075059,
+          "parametro_c": 0.21029624493178933
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.227544707383293,
+          "parametro_b": 1.3554820109302386,
+          "parametro_c": 9.585152032317226e-05
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.7546656234861244,
+          "parametro_b": 2.2138535394922503,
+          "parametro_c": 0.16991585729124042
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.7057102137154754,
+          "parametro_b": 2.5449722639249606,
+          "parametro_c": 0.15402853920631424
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1378394318557128,
+          "parametro_b": 0.01908437900297901,
+          "parametro_c": 0.001740107010946361
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.1874047897416844,
+          "parametro_b": -0.8176698056730075,
+          "parametro_c": 0.0005739021813989117
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.699185712919078,
+          "parametro_b": 1.170354926587176,
+          "parametro_c": 0.13856789128908506
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.4829771774655485,
+          "parametro_b": 2.369210050957268,
+          "parametro_c": 0.1809926843640077
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.7756051299355584,
+          "parametro_b": 1.3069151146382503,
+          "parametro_c": 0.1936738160476669
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.8225764156744475,
+          "parametro_b": 2.4030272328331415,
+          "parametro_c": 0.13484268360466783
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.944143346501371,
+          "parametro_b": 1.3128998182878477,
+          "parametro_c": 0.1932311309694528
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.2375837725758134,
+          "parametro_b": 0.8801841017603615,
+          "parametro_c": 0.1500354263733614
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 4.203906773335192,
+          "parametro_b": 1.8603202896662394,
+          "parametro_c": 0.20236704128801722
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.204016893329471,
+          "parametro_b": 2.11103294455115,
+          "parametro_c": 0.20917441561872555
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.5340492924873788,
+          "parametro_b": 0.3362541299554637,
+          "parametro_c": 0.04243015316280945
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.3672854481498193,
+          "parametro_b": 0.7667351307639629,
+          "parametro_c": 0.1679142031358101
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.482440741407514,
+          "parametro_b": 1.8926571452846361,
+          "parametro_c": 0.3379476225971491
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0648109229162934,
+          "parametro_b": -2.0121313546047626,
+          "parametro_c": 0.003564640498937042
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.7791758572162338,
+          "parametro_b": 0.02924337690219296,
+          "parametro_c": 0.0009941837337832592
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.964129347188566,
+          "parametro_b": 2.567358057163299,
+          "parametro_c": 0.3009346599848144
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.389667541923407,
+          "parametro_b": 2.8129665718297874,
+          "parametro_c": 0.1404922011289533
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.341386358349955,
+          "parametro_b": -0.34273679792362977,
+          "parametro_c": 0.00109607931179906
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.434379730561694,
+          "parametro_b": 2.336770915779236,
+          "parametro_c": 0.14080882114730991
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.623804785395165,
+          "parametro_b": 1.714117400474,
+          "parametro_c": 0.15865481707559703
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.408240621410006,
+          "parametro_b": 1.5920000957884457,
+          "parametro_c": 0.19685884923521976
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.9406705796813726,
+          "parametro_b": 0.43956212821404794,
+          "parametro_c": 0.15538764060989754
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.998484091039893,
+          "parametro_b": 1.0352629246089144,
+          "parametro_c": 0.1271577164199542
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 3.057813306094496,
+          "parametro_b": 2.770118365310725,
+          "parametro_c": 0.10908325199372935
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.6133110398732784,
+          "parametro_b": 1.1420709319941298,
+          "parametro_c": 0.12369294362325949
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.0661622786079525,
+          "parametro_b": 0.04871177229134109,
+          "parametro_c": 0.14773475017068075
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.688871382316499,
+          "parametro_b": 1.8389517893283376,
+          "parametro_c": 0.11316072677282936
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.764018443888083,
+          "parametro_b": 2.5324077088959984,
+          "parametro_c": 0.12296803378494991
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.488592287426974,
+          "parametro_b": 1.2540077357744281,
+          "parametro_c": 0.10677314263478403
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.0160909215457288,
+          "parametro_b": 0.12266405177414401,
+          "parametro_c": 0.10678989076934259
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.717315596131657,
+          "parametro_b": 2.472134599768154,
+          "parametro_c": 0.20572250768886113
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.4190820757297624,
+          "parametro_b": 1.0764039511496875,
+          "parametro_c": 0.2855820626567282
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 2.173660653314293,
+          "parametro_b": 0.5381508265593089,
+          "parametro_c": 0.22545887603475018
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7086867216955088,
+          "parametro_b": 0.3076204868539545,
+          "parametro_c": 0.14566491195650666
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.2849037960975807,
+          "parametro_b": 1.5285611259973273,
+          "parametro_c": 0.23473757583715582
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.9628799365389866,
+          "parametro_b": 1.510440669557664,
+          "parametro_c": 0.34140596082022023
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.5146131818218707,
+          "parametro_b": 0.3430461267854312,
+          "parametro_c": 0.06394150564463727
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.6152831572234343,
+          "parametro_b": 0.0875294029953625,
+          "parametro_c": 0.0032570591952786783
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.558505162998613,
+          "parametro_b": 1.927023887035379,
+          "parametro_c": 0.18984475405392198
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.3252830318516495,
+          "parametro_b": 1.2385304032996156,
+          "parametro_c": 0.08941558060304246
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.007426197453447,
+          "parametro_b": 2.0115310858104207,
+          "parametro_c": 0.2332185946693079
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.688422438963121,
+          "parametro_b": -0.47197996702029943,
+          "parametro_c": 0.0008081180753674965
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.4054447941541752,
+          "parametro_b": 2.0417936772619165,
+          "parametro_c": 0.29588486080525417
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 4,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.2278417125999217,
+          "parametro_b": 2.382815830180109,
+          "parametro_c": 0.12891722922006355
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.448254525445829,
+          "parametro_b": 2.6608753076761205,
+          "parametro_c": 0.21063820859744892
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.7240216352505913,
+          "parametro_b": 0.34359497598449396,
+          "parametro_c": 0.15144082514402887
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.9771175712129447,
+          "parametro_b": 0.28349628299328095,
+          "parametro_c": 0.2821953096593266
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.270513213349116,
+          "parametro_b": 1.2736119392790468,
+          "parametro_c": 0.24787867106428726
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.7513275256864693,
+          "parametro_b": 2.2604545420699758,
+          "parametro_c": 0.16569210718476365
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.1602510169345983,
+          "parametro_b": 1.1063763081552154,
+          "parametro_c": 0.17125124971314082
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.756632572672017,
+          "parametro_b": 2.5183461043514734,
+          "parametro_c": 0.12523412070710702
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.8164024167600283,
+          "parametro_b": 1.4248144516634167,
+          "parametro_c": 0.23858673034578134
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.3015887072481314,
+          "parametro_b": 0.9078700866054306,
+          "parametro_c": 0.2078878155366681
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 2.975924838263039,
+          "parametro_b": 2.0786543672161346,
+          "parametro_c": 0.19890051564883632
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 4.41386069956845,
+          "parametro_b": 2.148634383454498,
+          "parametro_c": 0.19716315457261907
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.829508603378731,
+          "parametro_b": 0.9912343042863908,
+          "parametro_c": 0.23191880636036877
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.440529624183802,
+          "parametro_b": 0.47456376934316685,
+          "parametro_c": 0.1538053979939143
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.3455601934264252,
+          "parametro_b": 1.5852477941011651,
+          "parametro_c": 0.16671685784844428
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.4282470994584389,
+          "parametro_b": -1.2847792942934066,
+          "parametro_c": 0.0008020943083367745
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.993415929802243,
+          "parametro_b": 2.2382129492367686,
+          "parametro_c": 0.2501294457866917
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.3544829364632347,
+          "parametro_b": 0.6566952125354585,
+          "parametro_c": 0.0003021336587826416
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 0.04670082140769654,
+          "parametro_b": 53.337871516162245,
+          "parametro_c": 0.13993084092825606
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.454925240461986,
+          "parametro_b": -0.5647437244959455,
+          "parametro_c": 0.0009394355955625157
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.509035451711571,
+          "parametro_b": 2.1305382866589904,
+          "parametro_c": 0.16686851820690154
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.778435711225558,
+          "parametro_b": 1.586446903375994,
+          "parametro_c": 0.16649971142775455
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.141747906139879,
+          "parametro_b": 1.2620923867194347,
+          "parametro_c": 0.10328060552469245
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.286072630655625,
+          "parametro_b": 0.47936207742958914,
+          "parametro_c": 0.27084265842562716
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 1.999010597164713,
+          "parametro_b": 0.8679771701382704,
+          "parametro_c": 0.16696907645230755
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 4.2688177697969145,
+          "parametro_b": 2.7021974269000797,
+          "parametro_c": 0.14736726956088683
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.3731837308476,
+          "parametro_b": 1.1548717647236761,
+          "parametro_c": 0.16067678656854986
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.6316036356993557,
+          "parametro_b": -1.0970663905935476,
+          "parametro_c": 0.000471798514469448
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.4655459061543668,
+          "parametro_b": 1.6419984403421788,
+          "parametro_c": 0.09946620688642872
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 4.196719746323254,
+          "parametro_b": 2.339093325558432,
+          "parametro_c": 0.13969300291118528
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.116825937983571,
+          "parametro_b": 1.3361405789815963,
+          "parametro_c": 0.15702609145715174
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.202371488101992,
+          "parametro_b": -0.17030706771642315,
+          "parametro_c": 0.00044708802327040746
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.690171083661737,
+          "parametro_b": 2.4642602777624765,
+          "parametro_c": 0.19536189702917608
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.165630901344945,
+          "parametro_b": 0.9012497642408583,
+          "parametro_c": 0.2907546198152237
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.570577378803205,
+          "parametro_b": -0.3193153926534865,
+          "parametro_c": 0.0004351507343019986
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.9971444550226962,
+          "parametro_b": 0.650125203469711,
+          "parametro_c": 0.2877835033925208
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 2.8569735800952336,
+          "parametro_b": 1.6828496792180168,
+          "parametro_c": 0.27913159977559615
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.057938427540041,
+          "parametro_b": 1.0303735147505175,
+          "parametro_c": 0.23171920626214818
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.156963537237498,
+          "parametro_b": 0.7033610269056484,
+          "parametro_c": 0.20981603582128464
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5173624463131742,
+          "parametro_b": 1.0525124600895694,
+          "parametro_c": 0.0035057879916337363
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.6264450252947977,
+          "parametro_b": 2.1910435034959264,
+          "parametro_c": 0.19100124585611275
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.108115344920082,
+          "parametro_b": 1.1909919173351378,
+          "parametro_c": 0.12762986816866753
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.489590326372709,
+          "parametro_b": 2.017430011717862,
+          "parametro_c": 0.27497888426171974
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.9986457291239508,
+          "parametro_b": 0.3486344606669647,
+          "parametro_c": 0.21658890286648066
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.2237123090089403,
+          "parametro_b": 1.3397461857388315,
+          "parametro_c": 9.433342243392468e-05
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.9960980751558048,
+          "parametro_b": 2.163101202467632,
+          "parametro_c": 0.18019850919584124
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.906777987181472,
+          "parametro_b": 2.551995518972803,
+          "parametro_c": 0.15875133709782838
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1317869175414526,
+          "parametro_b": 0.05439053819573843,
+          "parametro_c": 0.0017291050592726307
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.2133297939094074,
+          "parametro_b": -0.8201883649062035,
+          "parametro_c": 0.000598703045886516
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.8676904306453155,
+          "parametro_b": 1.2032823489605933,
+          "parametro_c": 0.14970789186401065
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.992877487893346,
+          "parametro_b": 2.320155412416524,
+          "parametro_c": 0.1755130502838993
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.8443992398006572,
+          "parametro_b": 1.3076789982119452,
+          "parametro_c": 0.1862454495788531
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.2397597125041084,
+          "parametro_b": 2.434037188790167,
+          "parametro_c": 0.13100683919724232
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.979505874694369,
+          "parametro_b": 1.3385479472555701,
+          "parametro_c": 0.19563241503403891
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 2.9900118946777074,
+          "parametro_b": 0.9048025907146204,
+          "parametro_c": 0.14122118874025938
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 4.037107441341985,
+          "parametro_b": 1.8834318328004787,
+          "parametro_c": 0.20674643618528524
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.59230530626241,
+          "parametro_b": 2.1549688607187574,
+          "parametro_c": 0.19865619478035307
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.5578861696786162,
+          "parametro_b": 0.2937424939455954,
+          "parametro_c": 0.03178382665988869
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.285868291183588,
+          "parametro_b": 0.7469667706569989,
+          "parametro_c": 0.15785905743933895
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.2556090635538,
+          "parametro_b": 1.8949698945352886,
+          "parametro_c": 0.3371668255440835
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0795394556801725,
+          "parametro_b": -2.0176233745196313,
+          "parametro_c": 0.005427615126541287
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8159217021969474,
+          "parametro_b": 0.02447406848160701,
+          "parametro_c": 0.0012570151700562943
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.0255401787128735,
+          "parametro_b": 2.767651479278685,
+          "parametro_c": 0.3169754959415231
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.4455519154868783,
+          "parametro_b": 2.7575969453662803,
+          "parametro_c": 0.13183569911264204
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3620557090979892,
+          "parametro_b": -0.3415973135477727,
+          "parametro_c": 0.0006742992469028314
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.210474360246768,
+          "parametro_b": 2.3510908961026984,
+          "parametro_c": 0.14688856845946854
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.895761010725885,
+          "parametro_b": 1.7185445604083158,
+          "parametro_c": 0.15658919239521588
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.38349858916227,
+          "parametro_b": 1.6060091222883313,
+          "parametro_c": 0.19119939041493342
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.0686140322359585,
+          "parametro_b": 0.46838135989221774,
+          "parametro_c": 0.1696910794112606
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 3.2069785709562733,
+          "parametro_b": 1.0878743557828563,
+          "parametro_c": 0.13812090401479077
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 2.6762355861149074,
+          "parametro_b": 2.9381681461876066,
+          "parametro_c": 0.1146354831875681
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.515215355031587,
+          "parametro_b": 1.1360627329419068,
+          "parametro_c": 0.11814054360199495
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.0538634213396407,
+          "parametro_b": 0.024874265791541127,
+          "parametro_c": 0.1256542997171469
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.7342510706525665,
+          "parametro_b": 1.864631581568467,
+          "parametro_c": 0.1180939445620491
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.584565620776986,
+          "parametro_b": 2.584543980949331,
+          "parametro_c": 0.11892649164695164
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.470970446948397,
+          "parametro_b": 1.289573326461854,
+          "parametro_c": 0.11399196033507343
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.0890644747487626,
+          "parametro_b": 0.1765470501132856,
+          "parametro_c": 0.14068496418335402
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.9117686930398654,
+          "parametro_b": 2.390079857803658,
+          "parametro_c": 0.20378752113889484
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.3783950283039776,
+          "parametro_b": 0.9967260922305221,
+          "parametro_c": 0.265733508192905
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.9353883547063082,
+          "parametro_b": 0.5679427548684467,
+          "parametro_c": 0.22398258776755423
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7558240890722188,
+          "parametro_b": 0.3034853631718267,
+          "parametro_c": 0.15674257568366576
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.574388324386307,
+          "parametro_b": 1.543515953630663,
+          "parametro_c": 0.23623992816900544
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.8089728845772268,
+          "parametro_b": 1.505299137680976,
+          "parametro_c": 0.33680311985777195
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.7540976944893725,
+          "parametro_b": 0.34732279793617366,
+          "parametro_c": 0.07166123932068631
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.6098866805321488,
+          "parametro_b": 0.008927419608078378,
+          "parametro_c": 0.002507126259982862
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.7998784086373143,
+          "parametro_b": 1.9216189676573612,
+          "parametro_c": 0.1910576498853193
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.239433438108681,
+          "parametro_b": 1.252633606664275,
+          "parametro_c": 0.08811858125903917
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.94013832631294,
+          "parametro_b": 2.0344099659231034,
+          "parametro_c": 0.23185210707905796
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.7711127708860164,
+          "parametro_b": -0.5009704939239569,
+          "parametro_c": 0.0005439037990008418
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.2447297098950856,
+          "parametro_b": 2.171169325074195,
+          "parametro_c": 0.28908863264483026
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 5,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.2737529015651148,
+          "parametro_b": 2.321750550087236,
+          "parametro_c": 0.122853655282401
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.163343011029927,
+          "parametro_b": 2.728253350411571,
+          "parametro_c": 0.20995013309641966
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.673589609868858,
+          "parametro_b": 0.3060262248393254,
+          "parametro_c": 0.151947718861962
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.862904968958465,
+          "parametro_b": 0.27386837345696124,
+          "parametro_c": 0.2841045603204067
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.279153182404247,
+          "parametro_b": 1.2411615700765295,
+          "parametro_c": 0.24463186131208858
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.8138713175436383,
+          "parametro_b": 2.2252862097155344,
+          "parametro_c": 0.16929299026509334
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.210055326553145,
+          "parametro_b": 1.0671107809233091,
+          "parametro_c": 0.16712868756115107
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.592563363008284,
+          "parametro_b": 2.513314985190274,
+          "parametro_c": 0.12925264312474843
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.408330228203165,
+          "parametro_b": 1.3867382660640202,
+          "parametro_c": 0.22703980443835292
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0258788096944262,
+          "parametro_b": 0.8761151338661153,
+          "parametro_c": 0.20781673104264334
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 2.914094238192616,
+          "parametro_b": 2.024305423850802,
+          "parametro_c": 0.1997803596016718
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 3.9328714857718134,
+          "parametro_b": 2.102176504225555,
+          "parametro_c": 0.20555959272048385
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.8830555471271704,
+          "parametro_b": 1.0033566597227908,
+          "parametro_c": 0.23666928794880898
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.583189179552063,
+          "parametro_b": 0.48132440698722934,
+          "parametro_c": 0.1670459809119842
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.442640154317996,
+          "parametro_b": 1.5339623056881768,
+          "parametro_c": 0.1773553352658529
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.4790178317893676,
+          "parametro_b": -1.27874429938756,
+          "parametro_c": 0.0016338563958834783
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 1.1811515439772502,
+          "parametro_b": 2.1749320107605863,
+          "parametro_c": 0.27115331299254186
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.4003936700269286,
+          "parametro_b": 0.6311134703487791,
+          "parametro_c": 0.0009613211334867609
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.5621028912551316,
+          "parametro_b": 3.6823034899188687,
+          "parametro_c": 0.19214861867934643
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4621491187955171,
+          "parametro_b": -0.5852238754623669,
+          "parametro_c": 0.0012081940836286497
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.257164703733535,
+          "parametro_b": 2.1062259450702108,
+          "parametro_c": 0.16384342195103124
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.626551008126588,
+          "parametro_b": 1.5647813269355244,
+          "parametro_c": 0.1729705594756253
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.2105530321370943,
+          "parametro_b": 1.2478461960505642,
+          "parametro_c": 0.10451758167292635
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.2468354786500333,
+          "parametro_b": 0.4235052996929391,
+          "parametro_c": 0.256816150730839
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.080322510176644,
+          "parametro_b": 0.7990477273576423,
+          "parametro_c": 0.15472425137013987
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 4.7627433833939765,
+          "parametro_b": 2.6345170463346363,
+          "parametro_c": 0.14993673074354516
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.3507875328113075,
+          "parametro_b": 1.1420373236442218,
+          "parametro_c": 0.1613951699488233
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.7407950031401285,
+          "parametro_b": -1.1292960790901159,
+          "parametro_c": 0.0008099049491928193
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.52813866387885,
+          "parametro_b": 1.6240214066322467,
+          "parametro_c": 0.10026362355791475
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.681381262809495,
+          "parametro_b": 2.359158171615252,
+          "parametro_c": 0.14477310821051909
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.2071595766541408,
+          "parametro_b": 1.332897957816362,
+          "parametro_c": 0.16060392387392067
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.363232219052708,
+          "parametro_b": -0.18146230016951845,
+          "parametro_c": 0.000460913759411729
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.7755830805205057,
+          "parametro_b": 2.4374155030130353,
+          "parametro_c": 0.19849284762198868
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.4664384081924005,
+          "parametro_b": 0.900704549737045,
+          "parametro_c": 0.3131952404979429
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.7127898633005725,
+          "parametro_b": -0.33818854848357194,
+          "parametro_c": 0.0007243220046247208
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.903613187509974,
+          "parametro_b": 0.6004970559441524,
+          "parametro_c": 0.2758285541670852
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.0428033463912323,
+          "parametro_b": 1.6366558518618028,
+          "parametro_c": 0.2795657042323212
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.2238581029797815,
+          "parametro_b": 1.0535564990347803,
+          "parametro_c": 0.241661128554659
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.2670653593185106,
+          "parametro_b": 0.7107848314175417,
+          "parametro_c": 0.21128494078179716
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5101440469606057,
+          "parametro_b": 1.1379205208211216,
+          "parametro_c": 0.006134716062065569
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.8672267777367595,
+          "parametro_b": 2.063627932829726,
+          "parametro_c": 0.19411985489907238
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.059991476425637,
+          "parametro_b": 1.164630872294916,
+          "parametro_c": 0.124923614327132
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.213836223208593,
+          "parametro_b": 1.9992664365326498,
+          "parametro_c": 0.27254555794978136
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 3.1393598434286742,
+          "parametro_b": 0.3995107892192434,
+          "parametro_c": 0.22360089035388026
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.2271349550302633,
+          "parametro_b": 1.3061245054761086,
+          "parametro_c": 0.00013799532300079259
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.8715150823003859,
+          "parametro_b": 2.181597955485843,
+          "parametro_c": 0.1836911717082387
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 3.1850133909911245,
+          "parametro_b": 2.4787032113348797,
+          "parametro_c": 0.15904789801507246
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1568256010043074,
+          "parametro_b": 0.07978982427331292,
+          "parametro_c": 0.0031121085048605914
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.284323987066787,
+          "parametro_b": -0.8051586133687482,
+          "parametro_c": 0.0007683080557862657
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.808524835038748,
+          "parametro_b": 1.2031567724336174,
+          "parametro_c": 0.15133543678388967
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.7765395505077684,
+          "parametro_b": 2.3306992781838582,
+          "parametro_c": 0.17245197718986924
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.9119451450418983,
+          "parametro_b": 1.3086186759707443,
+          "parametro_c": 0.18908626646963275
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.6382921773893946,
+          "parametro_b": 2.387151276300185,
+          "parametro_c": 0.12758681980264458
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.447654796110906,
+          "parametro_b": 1.344534676112372,
+          "parametro_c": 0.2039978001536443
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.2866366761660117,
+          "parametro_b": 0.9127383402181832,
+          "parametro_c": 0.1433796664790464
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.8416244215022064,
+          "parametro_b": 1.8926715055516714,
+          "parametro_c": 0.20414748840607141
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.8711460026933917,
+          "parametro_b": 2.1601791560694426,
+          "parametro_c": 0.19331960080665833
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.6251139449808545,
+          "parametro_b": 0.27404188581793315,
+          "parametro_c": 0.029952315569413107
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.211396671955264,
+          "parametro_b": 0.7238432891884046,
+          "parametro_c": 0.1484682378932792
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.598826594735224,
+          "parametro_b": 1.8940949625931776,
+          "parametro_c": 0.33360859203987625
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0529691862363117,
+          "parametro_b": -2.0340908151058708,
+          "parametro_c": 0.0036013861783248803
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8309648681484015,
+          "parametro_b": 0.04145899132904328,
+          "parametro_c": 0.0012038947369438367
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.7846901424074527,
+          "parametro_b": 3.0032054149079666,
+          "parametro_c": 0.29784348870697214
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.574818452682962,
+          "parametro_b": 2.6999826229650314,
+          "parametro_c": 0.13802046445769175
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3730715663186686,
+          "parametro_b": -0.3329837322914499,
+          "parametro_c": 0.0009191864279425122
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.190258715779425,
+          "parametro_b": 2.3415070606166513,
+          "parametro_c": 0.1499144649763046
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.178710291380496,
+          "parametro_b": 1.6955690753286017,
+          "parametro_c": 0.1511662403320586
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.3339281123734947,
+          "parametro_b": 1.5818810312372316,
+          "parametro_c": 0.19001645125073913
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.189031055080583,
+          "parametro_b": 0.5000232301509357,
+          "parametro_c": 0.18443542151301262
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 3.3071004432511506,
+          "parametro_b": 1.1198197208308798,
+          "parametro_c": 0.1497549382032873
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 2.2203291551356203,
+          "parametro_b": 3.0503138975583317,
+          "parametro_c": 0.11115996110015411
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.6229694061762108,
+          "parametro_b": 1.1262115220452764,
+          "parametro_c": 0.12039814920505475
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.029467573721868,
+          "parametro_b": 0.031909952217674224,
+          "parametro_c": 0.1135194771135204
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.6257924020229644,
+          "parametro_b": 1.84559482905527,
+          "parametro_c": 0.11435376794827426
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.681810252651411,
+          "parametro_b": 2.522965091838981,
+          "parametro_c": 0.11381292492756517
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.39877069127467,
+          "parametro_b": 1.2622194697513704,
+          "parametro_c": 0.11042942199311653
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.115694508437389,
+          "parametro_b": 0.21743682300371708,
+          "parametro_c": 0.1584312459658439
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8560090792274748,
+          "parametro_b": 2.3721750678604456,
+          "parametro_c": 0.20147965049515526
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.294629395497182,
+          "parametro_b": 0.966306429165807,
+          "parametro_c": 0.24418479765069767
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.9076401704453787,
+          "parametro_b": 0.6131429432081289,
+          "parametro_c": 0.23085803513411124
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7963388983803652,
+          "parametro_b": 0.3251164881132804,
+          "parametro_c": 0.16631213139683143
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.4772405119959116,
+          "parametro_b": 1.5397678186559929,
+          "parametro_c": 0.23626705871321338
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.6302688420419804,
+          "parametro_b": 1.4404989812063866,
+          "parametro_c": 0.324410951935949
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.805533012697915,
+          "parametro_b": 0.3355669982134011,
+          "parametro_c": 0.07557993070825995
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.6316646842765199,
+          "parametro_b": -0.030880693651063672,
+          "parametro_c": 0.002829472321557796
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.603249285813693,
+          "parametro_b": 1.9362413698725358,
+          "parametro_c": 0.19212874427263404
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.3082445783515038,
+          "parametro_b": 1.243778279776594,
+          "parametro_c": 0.08840473120755056
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.162027825194398,
+          "parametro_b": 1.9960084949081547,
+          "parametro_c": 0.23358945029989575
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 1.9123775280591961,
+          "parametro_b": -0.5251041990688565,
+          "parametro_c": 0.0006228157302869069
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.3992412137263384,
+          "parametro_b": 2.0900514079122128,
+          "parametro_c": 0.29133475697298494
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 6,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.3432864184642404,
+          "parametro_b": 2.3081615124845456,
+          "parametro_c": 0.12232710501041143
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.421043741114085,
+          "parametro_b": 2.6147601035998873,
+          "parametro_c": 0.2055688545857162
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.704717673173997,
+          "parametro_b": 0.2993037827783778,
+          "parametro_c": 0.15197364679346034
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.6548673834660983,
+          "parametro_b": 0.2552766074098511,
+          "parametro_c": 0.26770652177139276
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.122704264992732,
+          "parametro_b": 1.2180924326397138,
+          "parametro_c": 0.23638550271560269
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.2159217569899203,
+          "parametro_b": 2.2897796581797305,
+          "parametro_c": 0.17320123035247423
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.3503894733794524,
+          "parametro_b": 1.0739487264252283,
+          "parametro_c": 0.1753425533351261
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.8315733209790075,
+          "parametro_b": 2.4779440694056656,
+          "parametro_c": 0.13466901595333966
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.5764612113374437,
+          "parametro_b": 1.3539751928600106,
+          "parametro_c": 0.2204919507774359
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0447524997381703,
+          "parametro_b": 0.8475099540284046,
+          "parametro_c": 0.20473864085966845
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.152975572046705,
+          "parametro_b": 2.0010003929498232,
+          "parametro_c": 0.19920918102952864
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 4.832034831988093,
+          "parametro_b": 2.0661030515583554,
+          "parametro_c": 0.21798949426205724
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.878507404174323,
+          "parametro_b": 1.0445223316974648,
+          "parametro_c": 0.24052453543731442
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.666121458683579,
+          "parametro_b": 0.5303231141088329,
+          "parametro_c": 0.17972644772933224
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.3354974159251498,
+          "parametro_b": 1.5583665273511296,
+          "parametro_c": 0.17480036594283732
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.4850291474385522,
+          "parametro_b": -1.2836947976675146,
+          "parametro_c": 0.001380225052184838
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8983458680920018,
+          "parametro_b": 2.3636911568964183,
+          "parametro_c": 0.25444300385271323
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.3702532735452795,
+          "parametro_b": 0.6687727574165798,
+          "parametro_c": 0.0006352571417435963
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.4921389484467567,
+          "parametro_b": 3.7084957771086464,
+          "parametro_c": 0.20225062226452659
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4359927982037433,
+          "parametro_b": -0.5687282707264562,
+          "parametro_c": 0.0018564736925860076
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.435537201427451,
+          "parametro_b": 2.106446749591303,
+          "parametro_c": 0.16131324518648135
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.0771188007564225,
+          "parametro_b": 1.5801274043414233,
+          "parametro_c": 0.1702498146885793
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.2078464807437657,
+          "parametro_b": 1.2854654590831378,
+          "parametro_c": 0.11402672571949202
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.2578851500258796,
+          "parametro_b": 0.37061920977188756,
+          "parametro_c": 0.23882532807454387
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.1767674252741753,
+          "parametro_b": 0.7851845789531915,
+          "parametro_c": 0.15119951766012893
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 4.686669458131648,
+          "parametro_b": 2.5929751923431925,
+          "parametro_c": 0.14519074342570362
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.396438741352801,
+          "parametro_b": 1.1416603415101225,
+          "parametro_c": 0.15791246200005632
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.6757441683766137,
+          "parametro_b": -1.1545014561954512,
+          "parametro_c": 0.0008102659643816103
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.5607321975869575,
+          "parametro_b": 1.6006638216042839,
+          "parametro_c": 0.09569378339353682
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.9468090834935077,
+          "parametro_b": 2.327943481324442,
+          "parametro_c": 0.14628087714080168
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.1852301674388874,
+          "parametro_b": 1.3360879832622448,
+          "parametro_c": 0.1568227183831788
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.3792827894831388,
+          "parametro_b": -0.14491713591168492,
+          "parametro_c": 0.00028992630531510173
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.7244722501030072,
+          "parametro_b": 2.4249060352908756,
+          "parametro_c": 0.2012043147374381
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.2547687483215983,
+          "parametro_b": 0.9507613504630654,
+          "parametro_c": 0.3135535901124607
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.72707910661762,
+          "parametro_b": -0.30632343476938345,
+          "parametro_c": 0.00089001338593174
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 2.017004018671781,
+          "parametro_b": 0.6397494083940615,
+          "parametro_c": 0.2800541856895162
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 2.6132039101652165,
+          "parametro_b": 1.6704060475947455,
+          "parametro_c": 0.27884976390327454
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.385538304941462,
+          "parametro_b": 1.1152293937921198,
+          "parametro_c": 0.25862343700327173
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.13542728214531,
+          "parametro_b": 0.7424249163428754,
+          "parametro_c": 0.20834765670678518
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5489331658250789,
+          "parametro_b": 1.1291874959161565,
+          "parametro_c": 0.01061337359123256
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.8409372519422182,
+          "parametro_b": 2.107644237099383,
+          "parametro_c": 0.19327268712485654
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.135637551424651,
+          "parametro_b": 1.1809123602743363,
+          "parametro_c": 0.1278874201083665
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.3970560203649396,
+          "parametro_b": 2.0406922512479544,
+          "parametro_c": 0.27646297737014136
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 3.1558802669138064,
+          "parametro_b": 0.44434331577957653,
+          "parametro_c": 0.22101575598173867
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.2113871410498662,
+          "parametro_b": 1.3045447555784992,
+          "parametro_c": 0.00017721374652562838
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.9042843584044238,
+          "parametro_b": 2.1895109576579936,
+          "parametro_c": 0.18903590329080552
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.942213929529875,
+          "parametro_b": 2.5824613005508263,
+          "parametro_c": 0.16329210873265235
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1321510362835323,
+          "parametro_b": 0.09779889331099563,
+          "parametro_c": 0.0038592611825780357
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.266730013477468,
+          "parametro_b": -0.8167937325048432,
+          "parametro_c": 0.0012174968453490121
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.907931768867694,
+          "parametro_b": 1.2431382957490236,
+          "parametro_c": 0.15906975419099548
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.662605266674397,
+          "parametro_b": 2.2961628801621443,
+          "parametro_c": 0.1683410518204956
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.7380972886394543,
+          "parametro_b": 1.3342372755781196,
+          "parametro_c": 0.18399452230856503
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.1907166253179735,
+          "parametro_b": 2.4651414600537302,
+          "parametro_c": 0.12296504634864311
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.2108433691560885,
+          "parametro_b": 1.3940532458452037,
+          "parametro_c": 0.21038041102629482
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.1559465531568174,
+          "parametro_b": 0.9510280655236559,
+          "parametro_c": 0.1433458257149557
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.7179139098833196,
+          "parametro_b": 1.935140115654192,
+          "parametro_c": 0.20589831301506828
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.475999871814784,
+          "parametro_b": 2.258229087623323,
+          "parametro_c": 0.18173322765982627
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.7092328519442939,
+          "parametro_b": 0.2970384043923029,
+          "parametro_c": 0.04661212915988765
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.0790469765041206,
+          "parametro_b": 0.6883332496306765,
+          "parametro_c": 0.1336705133355914
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.375887397683223,
+          "parametro_b": 1.9005687688072939,
+          "parametro_c": 0.32816865285776636
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0433010718990068,
+          "parametro_b": -2.0278933100695604,
+          "parametro_c": 0.006741239733174756
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8283739601266822,
+          "parametro_b": 0.06451745980366819,
+          "parametro_c": 0.002051656400424025
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.809874597293332,
+          "parametro_b": 2.9361222104867437,
+          "parametro_c": 0.30323608512470396
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.5243540538480937,
+          "parametro_b": 2.7901279651917528,
+          "parametro_c": 0.1287782138835357
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.384012248790615,
+          "parametro_b": -0.34127127640837174,
+          "parametro_c": 0.0008222336075901453
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.005038559182916,
+          "parametro_b": 2.381297103498627,
+          "parametro_c": 0.15164162871066025
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.5258065695505705,
+          "parametro_b": 1.7088686653156375,
+          "parametro_c": 0.15130125707143513
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.241530513674012,
+          "parametro_b": 1.5792562117762832,
+          "parametro_c": 0.1821699170392408
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.133787801958634,
+          "parametro_b": 0.5425488395910306,
+          "parametro_c": 0.19468737433787658
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 3.246368700597083,
+          "parametro_b": 1.1635139674711392,
+          "parametro_c": 0.1560794249561131
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 2.0824772587709557,
+          "parametro_b": 3.2058143342144287,
+          "parametro_c": 0.11520620691479641
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.5068660229136057,
+          "parametro_b": 1.143723456478795,
+          "parametro_c": 0.12151561648257185
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.044764830824343,
+          "parametro_b": 0.0020347017974258626,
+          "parametro_c": 0.09087704143715736
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.6305516270661795,
+          "parametro_b": 1.9106155614610438,
+          "parametro_c": 0.12270801088183055
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.583316885835043,
+          "parametro_b": 2.601021485591303,
+          "parametro_c": 0.1128425624094247
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.4388238619502016,
+          "parametro_b": 1.2821053593575333,
+          "parametro_c": 0.11537036475798405
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.157617068427462,
+          "parametro_b": 0.22798919085699906,
+          "parametro_c": 0.1770955455249606
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8821866001027563,
+          "parametro_b": 2.419536641719836,
+          "parametro_c": 0.19887832485112086
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.3764023069290738,
+          "parametro_b": 0.9369366325978693,
+          "parametro_c": 0.2463421098629218
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.766742060309907,
+          "parametro_b": 0.5937349684222374,
+          "parametro_c": 0.22556034277073195
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.732214716942433,
+          "parametro_b": 0.3058572485513929,
+          "parametro_c": 0.16438967153676942
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.8152517089473172,
+          "parametro_b": 1.5522442542816313,
+          "parametro_c": 0.23520452349367543
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.4816668075731074,
+          "parametro_b": 1.3894089319981182,
+          "parametro_c": 0.3061417992857569
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.9771916188964123,
+          "parametro_b": 0.3238257586975774,
+          "parametro_c": 0.07991596883693021
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5957797652435356,
+          "parametro_b": -0.058779737205430956,
+          "parametro_c": 0.0029129469061604926
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.6698375068033666,
+          "parametro_b": 1.9557164952204416,
+          "parametro_c": 0.19436883784288192
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.155513194450327,
+          "parametro_b": 1.2547225633222379,
+          "parametro_c": 0.0873523417315535
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.9877901255820905,
+          "parametro_b": 2.011615868299762,
+          "parametro_c": 0.23062929445961078
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.0158284585715927,
+          "parametro_b": -0.5507052587901781,
+          "parametro_c": 0.0006770026216119141
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.3797632495500802,
+          "parametro_b": 2.1592397401698022,
+          "parametro_c": 0.2920279628794073
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 7,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.3804804472395569,
+          "parametro_b": 2.207996452319355,
+          "parametro_c": 0.12052070508194464
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.448585510557457,
+          "parametro_b": 2.6197466116882313,
+          "parametro_c": 0.20375461521588392
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.6719166922508513,
+          "parametro_b": 0.272273133131507,
+          "parametro_c": 0.15158905396335037
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.6293414841908893,
+          "parametro_b": 0.25188288901221817,
+          "parametro_c": 0.26910293530684826
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.0533597397545282,
+          "parametro_b": 1.1952393462655122,
+          "parametro_c": 0.23074764369701722
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.363992594848709,
+          "parametro_b": 2.273477406061818,
+          "parametro_c": 0.17723303036234844
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.4645410642265433,
+          "parametro_b": 1.0392707880770538,
+          "parametro_c": 0.17466726308463537
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.692803656038183,
+          "parametro_b": 2.4874407218348145,
+          "parametro_c": 0.1390101106027155
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.3163496443061473,
+          "parametro_b": 1.3142740921030296,
+          "parametro_c": 0.20833613390835687
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.0462911737200757,
+          "parametro_b": 0.8308833332888943,
+          "parametro_c": 0.2070996250192949
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.202198449108189,
+          "parametro_b": 1.9669294669025144,
+          "parametro_c": 0.1996731139339421
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 4.418004647567515,
+          "parametro_b": 2.007359692463119,
+          "parametro_c": 0.21876513421180654
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.798478029038858,
+          "parametro_b": 1.0482269627002376,
+          "parametro_c": 0.23748648491747237
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.7986840213459496,
+          "parametro_b": 0.5497541478046006,
+          "parametro_c": 0.19013700123235372
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.4357100897757245,
+          "parametro_b": 1.5302136471815757,
+          "parametro_c": 0.183561326437211
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.5103642238552326,
+          "parametro_b": -1.292726616511401,
+          "parametro_c": 0.0012934150495863478
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 1.117541115671343,
+          "parametro_b": 2.257323281015869,
+          "parametro_c": 0.27977277338762596
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.374153840244711,
+          "parametro_b": 0.6524354125035319,
+          "parametro_c": 0.0015327042141924905
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.7173149744671614,
+          "parametro_b": 3.2834245535293,
+          "parametro_c": 0.20297365399050124
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4195217790041905,
+          "parametro_b": -0.5808508046442155,
+          "parametro_c": 0.0012666484344744783
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.5481875231806415,
+          "parametro_b": 2.047535354672967,
+          "parametro_c": 0.161330194679987
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.176820448320808,
+          "parametro_b": 1.562379041878323,
+          "parametro_c": 0.1726456160622205
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.2831159995689054,
+          "parametro_b": 1.2922785222559914,
+          "parametro_c": 0.12312937501600414
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.3328107507616997,
+          "parametro_b": 0.3412418113486517,
+          "parametro_c": 0.22387548754711586
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.3296705430993025,
+          "parametro_b": 0.7732220961363824,
+          "parametro_c": 0.15405748349205958
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 5.323183805922498,
+          "parametro_b": 2.542342383679429,
+          "parametro_c": 0.1454008200520222
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.4330829805287033,
+          "parametro_b": 1.1325449541058843,
+          "parametro_c": 0.15852078693965935
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.7213902544250357,
+          "parametro_b": -1.185833602095731,
+          "parametro_c": 0.0006961654985783276
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.6515139241542423,
+          "parametro_b": 1.5782701732755868,
+          "parametro_c": 0.09910938032677058
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.6177040069839608,
+          "parametro_b": 2.3467045861483844,
+          "parametro_c": 0.14871957338420858
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.2012954210143345,
+          "parametro_b": 1.3436444135802517,
+          "parametro_c": 0.15663526176494047
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.511640786658818,
+          "parametro_b": -0.14799428050429572,
+          "parametro_c": 0.00018593082368308726
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.7882063273740487,
+          "parametro_b": 2.477176620211876,
+          "parametro_c": 0.2052457895238823
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.452136847905143,
+          "parametro_b": 0.9669295355447075,
+          "parametro_c": 0.3274797129244788
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.8091916563394306,
+          "parametro_b": -0.29373202262999687,
+          "parametro_c": 0.0004811528556253758
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.9246689061479243,
+          "parametro_b": 0.6310241371830794,
+          "parametro_c": 0.27861463074726844
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 2.5277880943928266,
+          "parametro_b": 1.6439077197188419,
+          "parametro_c": 0.27520525657628364
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.637642944590284,
+          "parametro_b": 1.1574986010291586,
+          "parametro_c": 0.2780840927668366
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.2604061627097667,
+          "parametro_b": 0.7427158367817918,
+          "parametro_c": 0.21221993724284205
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5569345493472435,
+          "parametro_b": 1.130237515071699,
+          "parametro_c": 0.00602552901679578
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.7341245388760298,
+          "parametro_b": 2.0722760779016367,
+          "parametro_c": 0.18891736156309072
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.1705680369894873,
+          "parametro_b": 1.1451274069057824,
+          "parametro_c": 0.1281345481605687
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.7271686563596376,
+          "parametro_b": 2.033941874134181,
+          "parametro_c": 0.27298771010635325
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 3.3289622282275886,
+          "parametro_b": 0.47483589702116275,
+          "parametro_c": 0.2278316495956568
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.1853731662677804,
+          "parametro_b": 1.3170784639420334,
+          "parametro_c": 0.0001217474282934924
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.7880300800302642,
+          "parametro_b": 2.2602687735840545,
+          "parametro_c": 0.18776752777523506
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.9618164590238134,
+          "parametro_b": 2.533111136058374,
+          "parametro_c": 0.16509095115704103
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1654423446203588,
+          "parametro_b": 0.13405579052563593,
+          "parametro_c": 0.013958636844370298
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.2872115886748023,
+          "parametro_b": -0.816813291445568,
+          "parametro_c": 0.0010475217546879307
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.845662524993209,
+          "parametro_b": 1.2402721488202006,
+          "parametro_c": 0.16097793903082924
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.450059338075013,
+          "parametro_b": 2.296567959299472,
+          "parametro_c": 0.16592492796908537
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.723534703807681,
+          "parametro_b": 1.3385634796268988,
+          "parametro_c": 0.18415186271531686
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.5230716650368583,
+          "parametro_b": 2.418779956695293,
+          "parametro_c": 0.1196669911229102
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.557035292442012,
+          "parametro_b": 1.3933986337362567,
+          "parametro_c": 0.21600930164175441
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.2740800249024034,
+          "parametro_b": 0.9482140525379364,
+          "parametro_c": 0.14290305984213875
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.413563440412035,
+          "parametro_b": 1.9380112680686248,
+          "parametro_c": 0.2038833984997069
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.4873778880156303,
+          "parametro_b": 2.3004909668521267,
+          "parametro_c": 0.1812099692409208
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.8220786641917828,
+          "parametro_b": 0.3185063935919749,
+          "parametro_c": 0.06587212731761384
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.0520554002661435,
+          "parametro_b": 0.6613333156786463,
+          "parametro_c": 0.12761507439807085
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 4.980126203944373,
+          "parametro_b": 1.9002276554759354,
+          "parametro_c": 0.3273477763039734
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.025490205655051,
+          "parametro_b": -2.033992758768425,
+          "parametro_c": 0.0038993121842990724
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8373755305816749,
+          "parametro_b": 0.0794126176095148,
+          "parametro_c": 0.0015925120973555797
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.611699111786833,
+          "parametro_b": 3.1629325075340633,
+          "parametro_c": 0.27313059744360496
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.395359080441795,
+          "parametro_b": 2.8604555781696557,
+          "parametro_c": 0.1279855303594847
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3939021746532025,
+          "parametro_b": -0.3416985807321095,
+          "parametro_c": 0.0009802642872481962
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 3.8657846335945965,
+          "parametro_b": 2.4478684742464556,
+          "parametro_c": 0.1522416551150406
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.531251740174149,
+          "parametro_b": 1.6977950159636248,
+          "parametro_c": 0.15032389583957
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.173023605094206,
+          "parametro_b": 1.5481478027604714,
+          "parametro_c": 0.17477329499391897
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.1445133915890455,
+          "parametro_b": 0.5641730243706531,
+          "parametro_c": 0.209779657655818
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 3.1027860530494165,
+          "parametro_b": 1.159044325929761,
+          "parametro_c": 0.15631042359126016
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 1.749047638239684,
+          "parametro_b": 3.3796780976124494,
+          "parametro_c": 0.11333943488620851
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.5385619341251626,
+          "parametro_b": 1.1321978881621622,
+          "parametro_c": 0.122252110082389
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.0317250412302768,
+          "parametro_b": -0.013604260020176302,
+          "parametro_c": 0.07060846694321961
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.5275628628815268,
+          "parametro_b": 1.9087815366180916,
+          "parametro_c": 0.11796627168905512
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.706468247667735,
+          "parametro_b": 2.5481745935034485,
+          "parametro_c": 0.11061820275270434
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.4295214069034103,
+          "parametro_b": 1.2531951531824885,
+          "parametro_c": 0.11446331773318329
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.1348876214319477,
+          "parametro_b": 0.2404031880290555,
+          "parametro_c": 0.1830386457319674
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8218406704593115,
+          "parametro_b": 2.3444162185551463,
+          "parametro_c": 0.19484167285404247
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.336403071998496,
+          "parametro_b": 0.8942311432383554,
+          "parametro_c": 0.23205612684009283
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.8852329367864693,
+          "parametro_b": 0.6305587372677868,
+          "parametro_c": 0.24754264517825603
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.8049007033305107,
+          "parametro_b": 0.30693551203423697,
+          "parametro_c": 0.1661546075083133
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 4.070307850803222,
+          "parametro_b": 1.5457406457826377,
+          "parametro_c": 0.23830993996383693
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.3668500119056395,
+          "parametro_b": 1.2870631709397222,
+          "parametro_c": 0.279968933612164
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 2.958546204819159,
+          "parametro_b": 0.32352930432249644,
+          "parametro_c": 0.08108818497869331
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5989051919386404,
+          "parametro_b": -0.09138679799448315,
+          "parametro_c": 0.002929451942551841
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.824620518941924,
+          "parametro_b": 1.9437167508784734,
+          "parametro_c": 0.19400517565153205
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.1869539281283172,
+          "parametro_b": 1.2610351948340452,
+          "parametro_c": 0.08770815302213947
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.6343764151946174,
+          "parametro_b": 1.9742480950892225,
+          "parametro_c": 0.23250240462053123
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.096892682750651,
+          "parametro_b": -0.5657437295716311,
+          "parametro_c": 0.0006212867267436499
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.429313741849121,
+          "parametro_b": 2.0506028677458437,
+          "parametro_c": 0.2876656136183004
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 8,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.4192730538543477,
+          "parametro_b": 2.242693813108161,
+          "parametro_c": 0.12409567656489666
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.729862669141567,
+          "parametro_b": 2.5641183299286987,
+          "parametro_c": 0.20612903072961777
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.6831420093120557,
+          "parametro_b": 0.28433647633112136,
+          "parametro_c": 0.15513700374183534
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.4828804591067417,
+          "parametro_b": 0.22757024561976,
+          "parametro_c": 0.2567026778865636
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.0254467030462258,
+          "parametro_b": 1.186898970734751,
+          "parametro_c": 0.22383069236103337
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 2.977291004420156,
+          "parametro_b": 2.320168560766583,
+          "parametro_c": 0.17896172372868094
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.7041701760093244,
+          "parametro_b": 1.0489252203283201,
+          "parametro_c": 0.18301605670515908
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.9703447583112736,
+          "parametro_b": 2.460030242821164,
+          "parametro_c": 0.13992537979562508
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.5338996126230002,
+          "parametro_b": 1.2991995245526227,
+          "parametro_c": 0.2100551809148258
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.040208886794981,
+          "parametro_b": 0.8022427593717192,
+          "parametro_c": 0.20441812510076596
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.222176306529663,
+          "parametro_b": 1.978108303658904,
+          "parametro_c": 0.19866850176125864
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 5.222642149079158,
+          "parametro_b": 2.036329168126428,
+          "parametro_c": 0.2240336326890433
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.698562782591679,
+          "parametro_b": 1.0578603485802691,
+          "parametro_c": 0.23772980044113695
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.689525644708018,
+          "parametro_b": 0.566642507383968,
+          "parametro_c": 0.18628081885237832
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.4038138283310764,
+          "parametro_b": 1.5801023625370454,
+          "parametro_c": 0.19146039732451417
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.477007216809616,
+          "parametro_b": -1.3177170913902192,
+          "parametro_c": 0.0011793487295767267
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.868310635112699,
+          "parametro_b": 2.448229018755276,
+          "parametro_c": 0.26330675070993287
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.3293190576520568,
+          "parametro_b": 0.6837284856016042,
+          "parametro_c": 0.00043792566259401436
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.6401451464347143,
+          "parametro_b": 3.3520631585873866,
+          "parametro_c": 0.20308399884985076
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4062807489740836,
+          "parametro_b": -0.574538286896058,
+          "parametro_c": 0.0017875713201417536
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.368677740958465,
+          "parametro_b": 2.079087998317324,
+          "parametro_c": 0.16144368802053907
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.044405875427556,
+          "parametro_b": 1.5698544366846443,
+          "parametro_c": 0.17507719730917343
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.2287839495148845,
+          "parametro_b": 1.3166764957919637,
+          "parametro_c": 0.12501483085294696
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.3527314872893226,
+          "parametro_b": 0.3059454201584871,
+          "parametro_c": 0.21377220075697898
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.403922143270917,
+          "parametro_b": 0.747939860745005,
+          "parametro_c": 0.14969523156278872
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 5.398232050242932,
+          "parametro_b": 2.5114135805634277,
+          "parametro_c": 0.1401646267244187
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.379255974631812,
+          "parametro_b": 1.1365348601567087,
+          "parametro_c": 0.15408489828423005
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.6567531670676867,
+          "parametro_b": -1.2155357132063023,
+          "parametro_c": 0.000669994500151052
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.6361591863173381,
+          "parametro_b": 1.5604355556189393,
+          "parametro_c": 0.09433471966930543
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 4.029264946344876,
+          "parametro_b": 2.3293564295427247,
+          "parametro_c": 0.14974049748864537
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.1924677459653097,
+          "parametro_b": 1.3416871887316697,
+          "parametro_c": 0.15641726772662534
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.4628962505537433,
+          "parametro_b": -0.1413299550500661,
+          "parametro_c": 0.00020755121240892594
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.7241840653752432,
+          "parametro_b": 2.467686452106807,
+          "parametro_c": 0.2060132885355777
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.2621017200205125,
+          "parametro_b": 0.9945846263941729,
+          "parametro_c": 0.3269043350760247
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.7866850427274157,
+          "parametro_b": -0.2703219613726795,
+          "parametro_c": 0.0006712897834943547
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 2.052518255625485,
+          "parametro_b": 0.6603613829057835,
+          "parametro_c": 0.2875292442726049
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 2.4791576953245076,
+          "parametro_b": 1.6506234881194164,
+          "parametro_c": 0.27822621763472044
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.667813801138812,
+          "parametro_b": 1.191143910452751,
+          "parametro_c": 0.28662327255830977
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.1542888245251355,
+          "parametro_b": 0.7566613626129429,
+          "parametro_c": 0.20370172116380697
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5850547703276512,
+          "parametro_b": 1.1036587325442402,
+          "parametro_c": 0.00578530483749109
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.7687797156537997,
+          "parametro_b": 2.135387848772367,
+          "parametro_c": 0.19140483646450696
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.1734341590119373,
+          "parametro_b": 1.1545003491431325,
+          "parametro_c": 0.1226453246784864
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.2487096349996154,
+          "parametro_b": 2.02165268375823,
+          "parametro_c": 0.2765547190917976
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 3.3661236217357087,
+          "parametro_b": 0.49052287178066134,
+          "parametro_c": 0.2215021255309514
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.189605187708032,
+          "parametro_b": 1.2904452288557895,
+          "parametro_c": 0.00016284546348923666
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.8331369907161346,
+          "parametro_b": 2.2183439857765146,
+          "parametro_c": 0.18876108590705373
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.4864990462862737,
+          "parametro_b": 2.622015791845359,
+          "parametro_c": 0.16184451068158962
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.155179066849536,
+          "parametro_b": 0.11884295574988156,
+          "parametro_c": 0.007181048010130168
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.266131368854796,
+          "parametro_b": -0.8197459906147638,
+          "parametro_c": 0.0020535340311911075
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.9336559596365324,
+          "parametro_b": 1.2530804140740204,
+          "parametro_c": 0.16823116922143655
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 5.0782752357912155,
+          "parametro_b": 2.2650732408881087,
+          "parametro_c": 0.16296131648894466
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.549548079700168,
+          "parametro_b": 1.3476105844487931,
+          "parametro_c": 0.17952286507160756
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.1347734486148235,
+          "parametro_b": 2.4535727548036763,
+          "parametro_c": 0.11862253773058139
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.2899298236167676,
+          "parametro_b": 1.4231047162556891,
+          "parametro_c": 0.21788252728937116
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.2196211206739007,
+          "parametro_b": 0.9731346024991637,
+          "parametro_c": 0.14236810238787198
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.5643271006486246,
+          "parametro_b": 1.936858192132962,
+          "parametro_c": 0.206003778142757
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.4104710586115443,
+          "parametro_b": 2.276995939998939,
+          "parametro_c": 0.17646920681481212
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.894257277262912,
+          "parametro_b": 0.3420830807987757,
+          "parametro_c": 0.07859729319054651
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.0781595588655457,
+          "parametro_b": 0.6430328132152727,
+          "parametro_c": 0.12798730881143522
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 4.880507748323967,
+          "parametro_b": 1.8837259580331622,
+          "parametro_c": 0.3225662122651963
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0521967411968323,
+          "parametro_b": -1.9800439962692677,
+          "parametro_c": 0.008307378840820346
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.8489191071690696,
+          "parametro_b": 0.08845414199450675,
+          "parametro_c": 0.0025662800457668293
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.7793529358235953,
+          "parametro_b": 2.803688217363451,
+          "parametro_c": 0.29276171340734086
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.4558061548452104,
+          "parametro_b": 2.8666699800903315,
+          "parametro_c": 0.12745378433571428
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4000697756680756,
+          "parametro_b": -0.34484443553699046,
+          "parametro_c": 0.001203365295651224
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.035118327504353,
+          "parametro_b": 2.4039399318378725,
+          "parametro_c": 0.1518615901709849
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.581110114128437,
+          "parametro_b": 1.7006197000379404,
+          "parametro_c": 0.14708249988822772
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.211916856419591,
+          "parametro_b": 1.5285380937906536,
+          "parametro_c": 0.1731153650700932
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.1571069882299088,
+          "parametro_b": 0.593204234101982,
+          "parametro_c": 0.21635981246946082
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 3.067391769583775,
+          "parametro_b": 1.196845942265171,
+          "parametro_c": 0.1605211633271234
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 1.6451549468338218,
+          "parametro_b": 3.4978094752043107,
+          "parametro_c": 0.11743819863764399
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.564204833936201,
+          "parametro_b": 1.1306116911090984,
+          "parametro_c": 0.12482334706040046
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.0904235515417833,
+          "parametro_b": -0.023087073280672128,
+          "parametro_c": 0.05979996677993259
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.581052136496706,
+          "parametro_b": 1.9381429470868032,
+          "parametro_c": 0.12494025743873242
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.5292845447654067,
+          "parametro_b": 2.5835327534343686,
+          "parametro_c": 0.10936250276874399
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.455327756136699,
+          "parametro_b": 1.261809326499929,
+          "parametro_c": 0.11578728702933008
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.171259515695808,
+          "parametro_b": 0.2409980397479704,
+          "parametro_c": 0.18703452550488675
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8452886638160457,
+          "parametro_b": 2.3819864403210618,
+          "parametro_c": 0.19421088810227524
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.3992344622680641,
+          "parametro_b": 0.8732974931760255,
+          "parametro_c": 0.23244109601239982
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.7167274262508552,
+          "parametro_b": 0.584466471896165,
+          "parametro_c": 0.2344254448601699
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.74333843764567,
+          "parametro_b": 0.2848933571697591,
+          "parametro_c": 0.15906280444260876
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 3.9931782773012965,
+          "parametro_b": 1.5493021135215264,
+          "parametro_c": 0.23402549861618147
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.3928535648210896,
+          "parametro_b": 1.2498280349490056,
+          "parametro_c": 0.27392264173426406
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.0721153365200053,
+          "parametro_b": 0.3073916368161302,
+          "parametro_c": 0.0868511851187473
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5736685516210015,
+          "parametro_b": -0.11806037377435309,
+          "parametro_c": 0.0034476539678147122
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.9435691562258532,
+          "parametro_b": 1.9216000869705834,
+          "parametro_c": 0.19564849764647968
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.1298458349063147,
+          "parametro_b": 1.258073079482632,
+          "parametro_c": 0.0909752944886723
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.026669809657059,
+          "parametro_b": 2.01592526145,
+          "parametro_c": 0.23028229865533867
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.1964903368295596,
+          "parametro_b": -0.5824906573199302,
+          "parametro_c": 0.0007028334117728584
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.3329520329368136,
+          "parametro_b": 2.160293823228915,
+          "parametro_c": 0.2856727381175019
+        }
+      ]
+    }
+  },
+  {
+    "iteracao": 9,
+    "resultados": {
+      "grupo_1": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.439907330545401,
+          "parametro_b": 2.188039629965646,
+          "parametro_c": 0.12618020066891292
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.473127718327411,
+          "parametro_b": 2.5956834262075326,
+          "parametro_c": 0.2028028603202937
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.6687730383409836,
+          "parametro_b": 0.27803444948240286,
+          "parametro_c": 0.15873805526108842
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.5871592165088493,
+          "parametro_b": 0.21904441573877229,
+          "parametro_c": 0.25782808734513574
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 3.0207688439808997,
+          "parametro_b": 1.149706629864256,
+          "parametro_c": 0.21736033591225304
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 3.264599799724313,
+          "parametro_b": 2.246936607173703,
+          "parametro_c": 0.17832696216538105
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.7625295696601873,
+          "parametro_b": 1.020042382549904,
+          "parametro_c": 0.1831762431330809
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 2.6966722845589626,
+          "parametro_b": 2.4692723644390138,
+          "parametro_c": 0.14128466154013897
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 2.3254847524685207,
+          "parametro_b": 1.2393798650882217,
+          "parametro_c": 0.20183171558378035
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.1176999143114066,
+          "parametro_b": 0.7840106886434963,
+          "parametro_c": 0.20373793015881034
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.3113472664662127,
+          "parametro_b": 1.9087853270108486,
+          "parametro_c": 0.1969624305653806
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 4.806162298792569,
+          "parametro_b": 1.950340994402638,
+          "parametro_c": 0.22178098715285977
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 2.660279837825723,
+          "parametro_b": 1.0321655902007658,
+          "parametro_c": 0.22922109003695923
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.6947448670650216,
+          "parametro_b": 0.5726659633306717,
+          "parametro_c": 0.19335263154209004
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 1.495873750628071,
+          "parametro_b": 1.5182140479680253,
+          "parametro_c": 0.19475785837696555
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.493792754750677,
+          "parametro_b": -1.3275891346787683,
+          "parametro_c": 0.0017469985820981592
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.9525972958796445,
+          "parametro_b": 2.318391016209361,
+          "parametro_c": 0.27069068055144874
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 1.3391890072436496,
+          "parametro_b": 0.6477612413334886,
+          "parametro_c": 0.0021064190031743323
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 1.7581002516672486,
+          "parametro_b": 3.1715631624983383,
+          "parametro_c": 0.20413796818448188
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.4075237339958255,
+          "parametro_b": -0.5786770789105004,
+          "parametro_c": 0.001887719725463989
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 5.346730132406222,
+          "parametro_b": 1.9970665399954384,
+          "parametro_c": 0.16131177099813285
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 4.084159759469327,
+          "parametro_b": 1.5516826929635883,
+          "parametro_c": 0.17485641036379743
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.324783508829213,
+          "parametro_b": 1.2889962821846366,
+          "parametro_c": 0.12983856175927802
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 2.4389617080538906,
+          "parametro_b": 0.2891230287994924,
+          "parametro_c": 0.2073951044587076
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.591589177700261,
+          "parametro_b": 0.7291884807180613,
+          "parametro_c": 0.15399806102004465
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 5.01494433851734,
+          "parametro_b": 2.5101694602950513,
+          "parametro_c": 0.1410333214983533
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.4416653115795386,
+          "parametro_b": 1.1219531973255945,
+          "parametro_c": 0.15381895224412795
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 1.6608279138498945,
+          "parametro_b": -1.2379232381782155,
+          "parametro_c": 0.0008785636451494439
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.7082999207984226,
+          "parametro_b": 1.5272057978567726,
+          "parametro_c": 0.09573333905813596
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 3.7027622319523443,
+          "parametro_b": 2.3128045650107576,
+          "parametro_c": 0.1519508922819816
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.2250707619753967,
+          "parametro_b": 1.328314495299271,
+          "parametro_c": 0.15674313779879606
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.536021463654324,
+          "parametro_b": -0.15562828020433442,
+          "parametro_c": 0.00022407381830413407
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.783604272129815,
+          "parametro_b": 2.442350252200895,
+          "parametro_c": 0.2062802370691147
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 2.4742929072780075,
+          "parametro_b": 0.9759143700048193,
+          "parametro_c": 0.3326295549303058
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.8280147056139275,
+          "parametro_b": -0.2750967999744716,
+          "parametro_c": 0.0005798403763318615
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.9891653398470233,
+          "parametro_b": 0.6486574045222956,
+          "parametro_c": 0.28630394426202255
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 2.4780506802803255,
+          "parametro_b": 1.6203067324520428,
+          "parametro_c": 0.27327801740197954
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 2.9044546375089615,
+          "parametro_b": 1.1953533921116846,
+          "parametro_c": 0.2974559811999931
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.2118249110729566,
+          "parametro_b": 0.7441938115121796,
+          "parametro_c": 0.2069497877442667
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.6017704880752941,
+          "parametro_b": 1.076443777525396,
+          "parametro_c": 0.0033591140271538628
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 1.8336492256016834,
+          "parametro_b": 2.0864571495660265,
+          "parametro_c": 0.19446213781348043
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 2.1975834061227006,
+          "parametro_b": 1.110068917352105,
+          "parametro_c": 0.1191731933961831
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 2.774228924359771,
+          "parametro_b": 2.033900385289736,
+          "parametro_c": 0.27564047820722676
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 3.4325026940170273,
+          "parametro_b": 0.5032630790359655,
+          "parametro_c": 0.22258133537848043
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.1792688820955348,
+          "parametro_b": 1.282233311137444,
+          "parametro_c": 0.00015643157397642727
+        }
+      ],
+      "grupo_2": [
+        {
+          "indice_questao": 0,
+          "parametro_a": 1.7359872605411517,
+          "parametro_b": 2.2624002797837823,
+          "parametro_c": 0.18434750169654565
+        },
+        {
+          "indice_questao": 1,
+          "parametro_a": 2.704506164281433,
+          "parametro_b": 2.5654408464875225,
+          "parametro_c": 0.1646515057321182
+        },
+        {
+          "indice_questao": 2,
+          "parametro_a": 1.1875578116261054,
+          "parametro_b": 0.1422261302536123,
+          "parametro_c": 0.014942813069548902
+        },
+        {
+          "indice_questao": 3,
+          "parametro_a": 2.201093826912866,
+          "parametro_b": -0.8283331445650337,
+          "parametro_c": 0.001095153357714296
+        },
+        {
+          "indice_questao": 4,
+          "parametro_a": 2.9115260507060228,
+          "parametro_b": 1.270069876754163,
+          "parametro_c": 0.17250348543949334
+        },
+        {
+          "indice_questao": 5,
+          "parametro_a": 4.8318270168109985,
+          "parametro_b": 2.2964030785539067,
+          "parametro_c": 0.16484626477599623
+        },
+        {
+          "indice_questao": 6,
+          "parametro_a": 3.5993025390064286,
+          "parametro_b": 1.3551812217524364,
+          "parametro_c": 0.17934930578701758
+        },
+        {
+          "indice_questao": 7,
+          "parametro_a": 3.551700985389826,
+          "parametro_b": 2.4207371214525795,
+          "parametro_c": 0.11770351977310506
+        },
+        {
+          "indice_questao": 8,
+          "parametro_a": 3.6575269096354672,
+          "parametro_b": 1.447837218267545,
+          "parametro_c": 0.22011947418467204
+        },
+        {
+          "indice_questao": 9,
+          "parametro_a": 3.306450212388024,
+          "parametro_b": 0.9836163032578848,
+          "parametro_c": 0.1463062757677143
+        },
+        {
+          "indice_questao": 10,
+          "parametro_a": 3.318917066617455,
+          "parametro_b": 1.9731437609374385,
+          "parametro_c": 0.20605014392211837
+        },
+        {
+          "indice_questao": 11,
+          "parametro_a": 2.4327934108053366,
+          "parametro_b": 2.339263743220148,
+          "parametro_c": 0.17882921542340502
+        },
+        {
+          "indice_questao": 12,
+          "parametro_a": 1.9205710954712334,
+          "parametro_b": 0.359467865129331,
+          "parametro_c": 0.09077464407500545
+        },
+        {
+          "indice_questao": 13,
+          "parametro_a": 2.0858510354333015,
+          "parametro_b": 0.6311765850052549,
+          "parametro_c": 0.12284303955485766
+        },
+        {
+          "indice_questao": 14,
+          "parametro_a": 5.042510288342391,
+          "parametro_b": 1.9109794891909797,
+          "parametro_c": 0.323312621157548
+        },
+        {
+          "indice_questao": 15,
+          "parametro_a": 1.0326832771355632,
+          "parametro_b": -1.9915966561643452,
+          "parametro_c": 0.0037296713687225247
+        },
+        {
+          "indice_questao": 16,
+          "parametro_a": 0.830344024148943,
+          "parametro_b": 0.1096205699893956,
+          "parametro_c": 0.0015849283358788033
+        },
+        {
+          "indice_questao": 17,
+          "parametro_a": 0.6072455895601409,
+          "parametro_b": 2.99038852157059,
+          "parametro_c": 0.259995425592564
+        },
+        {
+          "indice_questao": 18,
+          "parametro_a": 2.4189587417843947,
+          "parametro_b": 2.888955534300408,
+          "parametro_c": 0.12669681137818803
+        },
+        {
+          "indice_questao": 19,
+          "parametro_a": 1.3947596981651855,
+          "parametro_b": -0.34574556160756204,
+          "parametro_c": 0.001180024779565386
+        },
+        {
+          "indice_questao": 20,
+          "parametro_a": 4.0471279218695795,
+          "parametro_b": 2.4543895826659363,
+          "parametro_c": 0.15176880466422127
+        },
+        {
+          "indice_questao": 21,
+          "parametro_a": 5.45478145031765,
+          "parametro_b": 1.6991088955268498,
+          "parametro_c": 0.1477701660617673
+        },
+        {
+          "indice_questao": 22,
+          "parametro_a": 2.1534453350898297,
+          "parametro_b": 1.5378362940539845,
+          "parametro_c": 0.16931439736669343
+        },
+        {
+          "indice_questao": 23,
+          "parametro_a": 3.1044997231361244,
+          "parametro_b": 0.6113122529328957,
+          "parametro_c": 0.22374348678000677
+        },
+        {
+          "indice_questao": 24,
+          "parametro_a": 2.9386262097836413,
+          "parametro_b": 1.211114899935866,
+          "parametro_c": 0.16022796208503368
+        },
+        {
+          "indice_questao": 25,
+          "parametro_a": 1.7399586937224363,
+          "parametro_b": 3.439855548864749,
+          "parametro_c": 0.11737618228480247
+        },
+        {
+          "indice_questao": 26,
+          "parametro_a": 2.548011533059075,
+          "parametro_b": 1.1320269323945777,
+          "parametro_c": 0.12595676146682466
+        },
+        {
+          "indice_questao": 27,
+          "parametro_a": 2.06990034214514,
+          "parametro_b": -0.04279115821584719,
+          "parametro_c": 0.040686368562942256
+        },
+        {
+          "indice_questao": 28,
+          "parametro_a": 1.5153862114186059,
+          "parametro_b": 1.9517665613261852,
+          "parametro_c": 0.12270932486089835
+        },
+        {
+          "indice_questao": 29,
+          "parametro_a": 2.6980199176561563,
+          "parametro_b": 2.5524324772043503,
+          "parametro_c": 0.10755697768976642
+        },
+        {
+          "indice_questao": 30,
+          "parametro_a": 2.407318086278915,
+          "parametro_b": 1.257154832526424,
+          "parametro_c": 0.11367582763163069
+        },
+        {
+          "indice_questao": 31,
+          "parametro_a": 2.1559931726403585,
+          "parametro_b": 0.256638543744133,
+          "parametro_c": 0.18787382224679877
+        },
+        {
+          "indice_questao": 32,
+          "parametro_a": 1.8447203184999965,
+          "parametro_b": 2.35345113216434,
+          "parametro_c": 0.1939130364743577
+        },
+        {
+          "indice_questao": 33,
+          "parametro_a": 1.348176051728203,
+          "parametro_b": 0.8731826935614944,
+          "parametro_c": 0.22710866938033852
+        },
+        {
+          "indice_questao": 34,
+          "parametro_a": 1.8122802492091696,
+          "parametro_b": 0.6152110646712411,
+          "parametro_c": 0.24708709396448728
+        },
+        {
+          "indice_questao": 35,
+          "parametro_a": 1.7909695854531518,
+          "parametro_b": 0.28537192683127,
+          "parametro_c": 0.15815877360239133
+        },
+        {
+          "indice_questao": 36,
+          "parametro_a": 4.285608524040056,
+          "parametro_b": 1.5579058410727604,
+          "parametro_c": 0.23981404311378698
+        },
+        {
+          "indice_questao": 37,
+          "parametro_a": 1.3502658228261515,
+          "parametro_b": 1.205926498018371,
+          "parametro_c": 0.25997022660845315
+        },
+        {
+          "indice_questao": 38,
+          "parametro_a": 3.04408536374706,
+          "parametro_b": 0.3153590184159604,
+          "parametro_c": 0.08568666015905428
+        },
+        {
+          "indice_questao": 39,
+          "parametro_a": 0.5666231002111642,
+          "parametro_b": -0.1296834630398826,
+          "parametro_c": 0.0033739785430233365
+        },
+        {
+          "indice_questao": 40,
+          "parametro_a": 3.795804810424047,
+          "parametro_b": 1.9302980771106377,
+          "parametro_c": 0.1934101310307152
+        },
+        {
+          "indice_questao": 41,
+          "parametro_a": 3.242530864600026,
+          "parametro_b": 1.280125368575454,
+          "parametro_c": 0.09498709133673235
+        },
+        {
+          "indice_questao": 42,
+          "parametro_a": 3.6214738660706405,
+          "parametro_b": 1.969153813986193,
+          "parametro_c": 0.23062171906038048
+        },
+        {
+          "indice_questao": 43,
+          "parametro_a": 2.266947672755116,
+          "parametro_b": -0.5934550888755729,
+          "parametro_c": 0.0005863199346651219
+        },
+        {
+          "indice_questao": 44,
+          "parametro_a": 1.4417757182859876,
+          "parametro_b": 2.060193410844045,
+          "parametro_c": 0.28479253577567387
+        }
+      ]
+    }
+  }
+]
